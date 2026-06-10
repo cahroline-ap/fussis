@@ -1,0 +1,1801 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fussis Lava Rápido — Lavagem Profissional e Estética Automotiva</title>
+  <meta name="description" content="Fussis Lava Rápido: lavagem profissional, polimento, vitrificação e cristalização de vidros. Cuidado premium para o seu veículo.">
+  <meta property="og:title" content="Fussis Lava Rápido — Lavagem Profissional">
+  <meta property="og:description" content="Lavagem profissional, produtos premium e atendimento dedicado para o seu veículo.">
+  <meta property="og:image" content="IMAGEM1.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://fussis.com.br">
+  <meta name="theme-color" content="#B82025">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoWash","name":"Fussis Lava Rápido","description":"Lavagem profissional, polimento, vitrificação e cristalização de vidros","url":"https://fussis.com.br"}</script>
+  <style>
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; font-size: 16px; line-height: 1.6; color: #FFFFFF; background: #0D0D0D; overflow-x: hidden; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    ul { list-style: none; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+    /* ============================================================
+       CSS VARIABLES
+    ============================================================ */
+    :root {
+      --brand: #B82025;
+      --brand-light: #D42A2F;
+      --brand-dark: #8F171B;
+      --brand-subtle: rgba(184,32,37,0.08);
+      --brand-glow: rgba(184,32,37,0.28);
+      --dark-900: #0D0D0D;
+      --dark-800: #111111;
+      --dark-700: #1A1A1A;
+      --dark-600: #222222;
+      --dark-500: #2D2D2D;
+      --gray-500: #6B6B6B;
+      --gray-400: #8E8E8E;
+      --gray-300: #AAAAAA;
+      --gray-200: #D0D0D0;
+      --gray-100: #E8E8E8;
+      --gray-50: #F5F5F5;
+      --white: #FFFFFF;
+      --ease: cubic-bezier(0.25,0.46,0.45,0.94);
+      --ease-out: cubic-bezier(0.16,1,0.3,1);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 24px;
+      --radius-full: 999px;
+      --shadow-brand: 0 8px 32px rgba(184,32,37,0.32);
+    }
+
+    /* ============================================================
+       TYPOGRAPHY SCALE
+    ============================================================ */
+    .hero-title      { font-family:'Outfit',sans-serif; font-size:clamp(42px,6vw,78px); font-weight:800; line-height:1.04; letter-spacing:-0.03em; }
+    .section-mega    { font-family:'Outfit',sans-serif; font-size:clamp(36px,5vw,64px); font-weight:800; line-height:1.08; letter-spacing:-0.02em; }
+    .section-title   { font-family:'Outfit',sans-serif; font-size:clamp(26px,3.5vw,42px); font-weight:700; line-height:1.15; letter-spacing:-0.02em; }
+    .section-eyebrow { font-size:0.74rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--brand); }
+    .lead-text       { font-size:clamp(16px,1.3vw,20px); line-height:1.55; color:rgba(255,255,255,.58); }
+    .stat-mega       { font-family:'Outfit',sans-serif; font-size:clamp(44px,7vw,84px); font-weight:800; line-height:0.92; letter-spacing:-0.03em; }
+    .quote-mega      { font-family:'Outfit',sans-serif; font-size:clamp(28px,4.5vw,62px); font-weight:800; line-height:1.1; letter-spacing:-0.03em; }
+
+    /* ============================================================
+       UTILITIES
+    ============================================================ */
+    .container      { max-width:1200px; margin:0 auto; padding:0 24px; }
+    .btn-primary    { display:inline-flex; align-items:center; gap:8px; padding:15px 32px; background:var(--brand); color:#fff; font-family:'Plus Jakarta Sans',sans-serif; font-size:0.93rem; font-weight:700; border-radius:var(--radius-full); transition:background .25s var(--ease),transform .2s var(--ease),box-shadow .25s var(--ease); border:none; cursor:pointer; }
+    .btn-primary:hover { background:var(--brand-dark); transform:scale(1.02); box-shadow:var(--shadow-brand); }
+    .btn-secondary  { display:inline-flex; align-items:center; gap:8px; padding:15px 32px; background:transparent; color:#fff; font-family:'Plus Jakarta Sans',sans-serif; font-size:0.93rem; font-weight:700; border-radius:var(--radius-full); border:2px solid rgba(255,255,255,0.38); transition:all .25s var(--ease); cursor:pointer; }
+    .btn-secondary:hover { background:rgba(255,255,255,0.1); border-color:rgba(255,255,255,0.7); }
+    .btn-wpp        { display:inline-flex; align-items:center; gap:10px; padding:15px 32px; background:#25D366; color:#fff; font-family:'Plus Jakarta Sans',sans-serif; font-size:0.93rem; font-weight:700; border-radius:var(--radius-full); transition:all .25s var(--ease); cursor:pointer; border:none; }
+    .btn-wpp:hover  { background:#1DA955; transform:scale(1.02); box-shadow:0 8px 24px rgba(37,211,102,0.32); }
+    .section-header { text-align:center; margin-bottom:56px; }
+    .section-header .section-eyebrow { display:block; margin-bottom:10px; }
+    .section-header .section-title   { margin-bottom:14px; }
+    .section-header .lead-text       { max-width:520px; margin:0 auto; }
+
+    /* ============================================================
+       IMAGE FALLBACK
+    ============================================================ */
+    img.img-missing { opacity:0; }
+    .hero-bg, .callout-bg, .service-card-img, .premium-card-img {
+      position:relative;
+      background: repeating-linear-gradient(135deg,#2a2a2a 0,#2a2a2a 12px,#1a1a1a 12px,#1a1a1a 24px);
+    }
+    .hero-bg:has(img.img-missing)::after,
+    .callout-bg:has(img.img-missing)::after,
+    .service-card-img:has(img.img-missing)::after,
+    .premium-card-img:has(img.img-missing)::after {
+      content:attr(data-name); position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+      background:rgba(184,32,37,.95); color:#fff; padding:10px 18px; border-radius:8px;
+      border:2px dashed rgba(255,255,255,.4); font-size:12px; font-weight:700;
+      letter-spacing:.1em; white-space:nowrap; z-index:2; font-family:monospace;
+    }
+
+    /* ============================================================
+       SCROLL ANIMATIONS
+    ============================================================ */
+    .aos { opacity:0; transform:translateY(28px); transition:opacity .7s var(--ease-out),transform .7s var(--ease-out); }
+    .aos.in  { opacity:1; transform:translateY(0); }
+    .aos.d1  { transition-delay:.1s; }
+    .aos.d2  { transition-delay:.2s; }
+    .aos.d3  { transition-delay:.3s; }
+    .aos.d4  { transition-delay:.4s; }
+    .aos.d5  { transition-delay:.5s; }
+
+    /* ============================================================
+       TOP BAR
+    ============================================================ */
+    .topbar { background:var(--dark-800); padding:8px 0; border-bottom:1px solid var(--dark-500); }
+    .topbar-inner { max-width:1200px; margin:0 auto; padding:0 24px; display:flex; justify-content:space-between; align-items:center; }
+    .topbar-left  { display:flex; gap:22px; }
+    .topbar-item  { display:flex; align-items:center; gap:7px; font-size:0.79rem; color:var(--gray-300); }
+    .topbar-right { display:flex; gap:14px; }
+    .topbar-social { display:flex; align-items:center; color:var(--gray-400); transition:color .2s; }
+    .topbar-social:hover { color:var(--brand-light); }
+
+    /* ============================================================
+       HEADER
+    ============================================================ */
+    .header { position:sticky; top:0; z-index:100; background:rgba(10,10,10,.97); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid transparent; transition:border-color .3s,box-shadow .3s; }
+    .header.scrolled { border-color:rgba(255,255,255,.08); box-shadow:0 2px 20px rgba(0,0,0,.4); }
+    .header-inner { max-width:1200px; margin:0 auto; padding:0 24px; height:68px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .logo         { display:flex; align-items:center; cursor:pointer; }
+    .logo img     { height:82px; width:auto; object-fit:contain; display:block; }
+    .logo-text    { font-family:'Outfit',sans-serif; font-size:1.55rem; font-weight:800; color:var(--brand); letter-spacing:-0.03em; }
+    .logo-sub     { font-size:0.56rem; font-weight:700; letter-spacing:0.22em; text-transform:uppercase; color:var(--gray-400); margin-top:2px; }
+    .nav          { display:flex; align-items:center; gap:2px; }
+    .nav-link     { font-size:0.87rem; font-weight:600; color:rgba(255,255,255,.82); padding:8px 13px; border-radius:var(--radius-sm); transition:color .2s,background .2s; cursor:pointer; }
+    .nav-link:hover, .nav-link.active { color:var(--brand-light); background:rgba(184,32,37,.12); }
+    .header-cta   { padding:11px 22px; font-size:0.87rem; font-weight:700; white-space:nowrap; }
+    /* Dropdown Unidades */
+    .nav-dropdown { position:relative; }
+    .nav-dd-trigger { display:inline-flex; align-items:center; gap:4px; }
+    .nav-dd-trigger .dd-chevron { transition:transform .2s; flex-shrink:0; }
+    .nav-dd-trigger.open .dd-chevron { transform:rotate(180deg); }
+    .nav-dd-panel { position:absolute; top:calc(100% + 12px); left:50%; transform:translateX(-50%); background:#1a1a1a; border-radius:14px; box-shadow:0 8px 40px rgba(0,0,0,.5); border:1px solid rgba(255,255,255,.08); min-width:500px; display:none; padding:6px; z-index:200; }
+    .nav-dd-panel::before { content:''; position:absolute; top:-5px; left:50%; transform:translateX(-50%) rotate(45deg); width:10px; height:10px; background:#1a1a1a; border-left:1px solid rgba(255,255,255,.08); border-top:1px solid rgba(255,255,255,.08); border-radius:2px 0 0 0; }
+    .nav-dd-panel.open { display:flex; }
+    .nav-dd-item { flex:1; display:flex; flex-direction:column; align-items:center; gap:8px; padding:14px 8px; border-radius:10px; text-decoration:none; color:rgba(255,255,255,.82); font-size:.79rem; font-weight:600; transition:background .2s,color .2s; text-align:center; position:relative; }
+    .nav-dd-item + .nav-dd-item::before { content:''; position:absolute; left:0; top:18%; height:64%; width:1px; background:rgba(255,255,255,.08); }
+    .nav-dd-item:hover { background:rgba(184,32,37,.12); color:var(--brand-light); }
+    .nav-dd-item svg { color:var(--brand); }
+    .hamburger    { display:none; flex-direction:column; gap:5px; padding:6px; border-radius:var(--radius-sm); transition:background .2s; }
+    .hamburger:hover { background:rgba(255,255,255,.08); }
+    .hamburger span { display:block; width:24px; height:2px; background:rgba(255,255,255,.85); border-radius:2px; transition:all .3s var(--ease); }
+    .hamburger.open span:nth-child(1) { transform:rotate(45deg) translate(5px,5px); }
+    .hamburger.open span:nth-child(2) { opacity:0; transform:translateX(8px); }
+    .hamburger.open span:nth-child(3) { transform:rotate(-45deg) translate(5px,-5px); }
+
+    /* ============================================================
+       MOBILE MENU
+    ============================================================ */
+    .mob-overlay { display:none; position:fixed; inset:0; z-index:99; background:rgba(0,0,0,.5); opacity:0; transition:opacity .3s; pointer-events:none; }
+    .mob-overlay.open { opacity:1; pointer-events:all; }
+    .mob-menu { position:fixed; top:0; right:-320px; width:288px; height:100vh; background:#111; z-index:101; padding:72px 24px 36px; display:flex; flex-direction:column; gap:4px; transition:right .35s var(--ease-out); overflow-y:auto; box-shadow:-8px 0 40px rgba(0,0,0,.5); }
+    .mob-menu.open { right:0; }
+    .mob-link { font-size:1.05rem; font-weight:600; color:rgba(255,255,255,.82); padding:13px 16px; border-radius:var(--radius-md); transition:all .2s; cursor:pointer; }
+    .mob-link:hover, .mob-link.active { background:rgba(184,32,37,.12); color:var(--brand-light); }
+    .mob-divider { height:1px; background:rgba(255,255,255,.08); margin:8px 0; }
+    .mob-section-lbl { font-size:.67rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:rgba(255,255,255,.35); padding:10px 16px 2px; }
+    .mob-sub-link { font-size:.93rem; font-weight:600; color:rgba(255,255,255,.75); padding:10px 16px 10px 26px; border-radius:var(--radius-md); transition:all .2s; display:flex; align-items:center; gap:9px; text-decoration:none; }
+    .mob-sub-link svg { color:var(--brand); flex-shrink:0; }
+    .mob-sub-link:hover { background:rgba(184,32,37,.12); color:var(--brand-light); }
+
+    /* ============================================================
+       HERO
+    ============================================================ */
+    .hero { position:relative; min-height:90vh; display:flex; align-items:center; overflow:hidden; }
+    .hero-bg { position:absolute; inset:0; z-index:0; }
+    .hero-bg picture, .hero-bg img { width:100%; height:100%; object-fit:cover; object-position:center; display:block; }
+    .hero-overlay { position:absolute; inset:0; background:linear-gradient(110deg,rgba(13,13,13,.6) 0%,rgba(100,15,20,.32) 50%,rgba(13,13,13,.42) 100%); z-index:1; }
+    .hero-content { position:relative; z-index:2; max-width:1200px; margin:0 auto; padding:120px 24px 90px; width:100%; }
+    .hero-badge { display:inline-flex; align-items:center; gap:8px; padding:6px 14px; background:rgba(184,32,37,.18); border:1px solid rgba(184,32,37,.38); border-radius:var(--radius-full); font-size:0.76rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:rgba(255,255,255,.9); margin-bottom:24px; }
+    .hero-dot   { width:6px; height:6px; background:var(--brand-light); border-radius:50%; animation:blink 2s ease-in-out infinite; }
+    @keyframes blink { 0%,100%{opacity:1}50%{opacity:.35} }
+    .hero-title  { color:#fff; max-width:680px; margin-bottom:20px; }
+    .hero-sub    { font-size:clamp(16px,1.3vw,20px); color:rgba(255,255,255,.72); max-width:500px; margin-bottom:40px; line-height:1.6; }
+    .hero-actions { display:flex; gap:14px; flex-wrap:wrap; }
+    .hero-scroll { position:absolute; bottom:36px; left:50%; transform:translateX(-50%); z-index:2; display:flex; flex-direction:column; align-items:center; gap:6px; }
+    .hero-scroll-line { width:1px; height:36px; background:linear-gradient(to bottom,rgba(255,255,255,.5),transparent); animation:scrollAnim 2s ease-in-out infinite; }
+    @keyframes scrollAnim { 0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom} }
+    .hero-scroll-text { font-size:0.66rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.35); }
+    /* Hero entrance */
+    .hero-badge    { animation:fadeUp .6s var(--ease-out) .1s both; }
+    .hero-title    { animation:fadeUp .7s var(--ease-out) .25s both; }
+    .hero-sub      { animation:fadeUp .7s var(--ease-out) .4s both; }
+    .hero-actions  { animation:fadeUp .7s var(--ease-out) .55s both; }
+    @keyframes fadeUp { from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)} }
+
+    /* ============================================================
+       STATS
+    ============================================================ */
+    .stats { background:var(--dark-800); padding:68px 0; }
+    .stats-grid { display:grid; grid-template-columns:repeat(4,1fr); }
+    .stat-item  { padding:32px 24px; text-align:center; border-right:1px solid var(--dark-500); }
+    .stat-item:last-child { border-right:none; }
+    .stat-number { font-family:'Outfit',sans-serif; font-size:clamp(40px,5.5vw,72px); font-weight:800; color:var(--brand); line-height:.9; letter-spacing:-0.03em; display:block; margin-bottom:6px; }
+    .stat-bar    { width:28px; height:2px; background:var(--brand); border-radius:2px; margin:10px auto; }
+    .stat-label  { font-size:0.8rem; font-weight:600; color:var(--gray-400); letter-spacing:.08em; text-transform:uppercase; }
+
+    /* ============================================================
+       SERVICES
+    ============================================================ */
+    .services { padding:96px 0; background:#111; }
+    .services-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+    .service-card { background:#1a1a1a; border-radius:var(--radius-xl); overflow:hidden; border:1px solid rgba(255,255,255,.07); transition:transform .3s var(--ease),box-shadow .3s var(--ease); }
+    .service-card:hover { transform:translateY(-6px); box-shadow:0 16px 48px rgba(0,0,0,.4),0 0 0 1px rgba(184,32,37,.15); }
+    .service-card-img { aspect-ratio:3/2; overflow:hidden; }
+    .service-card-img img { width:100%; height:100%; object-fit:cover; transition:transform .5s var(--ease); }
+    .service-card:hover .service-card-img img { transform:scale(1.06); }
+    .service-card-body { padding:26px 26px 30px; }
+    .service-icon { width:42px; height:42px; background:rgba(184,32,37,.15); border-radius:var(--radius-md); display:flex; align-items:center; justify-content:center; margin-bottom:14px; }
+    .service-name { font-family:'Outfit',sans-serif; font-size:1.15rem; font-weight:700; color:#fff; margin-bottom:9px; }
+    .service-desc { font-size:0.88rem; line-height:1.6; color:rgba(255,255,255,.55); margin-bottom:22px; }
+    .service-cta  { width:100%; padding:12px 20px; font-size:0.87rem; }
+    /* ============================================================
+       PRODUTOS (sem imagem)
+    ============================================================ */
+    .produtos { padding:96px 0; background:#0D0D0D; }
+    .produtos-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+    .prod-card { background:#1a1a1a; border-radius:var(--radius-xl); padding:40px 32px 36px; border:1px solid rgba(255,255,255,.07); transition:transform .3s var(--ease),box-shadow .3s var(--ease); display:flex; flex-direction:column; }
+    .prod-card:hover { transform:translateY(-6px); box-shadow:0 16px 48px rgba(0,0,0,.4),0 0 0 1px rgba(184,32,37,.15); }
+    .prod-icon { width:60px; height:60px; background:rgba(184,32,37,.12); border-radius:var(--radius-lg); display:flex; align-items:center; justify-content:center; margin-bottom:20px; }
+    .prod-tag { display:inline-block; background:rgba(184,32,37,.12); color:var(--brand-light); border-radius:20px; padding:4px 12px; font-size:0.75rem; font-weight:700; letter-spacing:.02em; text-transform:uppercase; margin-bottom:16px; width:fit-content; }
+    .prod-name { font-family:'Outfit',sans-serif; font-size:1.25rem; font-weight:700; color:#fff; margin-bottom:10px; }
+    .prod-desc { font-size:0.88rem; line-height:1.65; color:rgba(255,255,255,.55); margin-bottom:28px; flex:1; }
+    .prod-cta { width:100%; padding:12px 20px; font-size:0.87rem; }
+
+    /* ============================================================
+       PREMIUM (legado — mantido para compatibilidade)
+    ============================================================ */
+    .premium { padding:64px 0 96px; background:#111; position:relative; overflow:hidden; }
+    .premium-divider { border:none; border-top:1px solid rgba(255,255,255,.07); margin:72px 0 64px; }
+    .premium .section-eyebrow { color:var(--brand-light); }
+    .premium .section-title   { color:#fff; }
+    .premium .lead-text       { color:rgba(255,255,255,.55); }
+    .premium-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+    .premium-card { background:#fff; border-radius:var(--radius-xl); overflow:hidden; border:1px solid var(--gray-100); transition:transform .3s var(--ease),border-color .3s,box-shadow .3s; position:relative; }
+    .premium-card::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:var(--brand); transform:scaleX(0); transform-origin:left; transition:transform .35s var(--ease); z-index:1; }
+    .premium-card:hover { transform:translateY(-8px); border-color:rgba(184,32,37,.35); box-shadow:0 20px 56px rgba(0,0,0,.2),0 0 0 1px rgba(184,32,37,.12); }
+    .premium-card:hover::before { transform:scaleX(1); }
+    .premium-card-img { aspect-ratio:3/2; overflow:hidden; }
+    .premium-card-img img { width:100%; height:100%; object-fit:cover; transition:transform .5s var(--ease); }
+    .premium-card:hover .premium-card-img img { transform:scale(1.06); }
+    .premium-card-body { padding:24px 26px 28px; }
+    .premium-badge { display:inline-block; padding:4px 12px; background:rgba(184,32,37,.1); border:1px solid rgba(184,32,37,.25); border-radius:var(--radius-full); font-size:0.72rem; font-weight:700; color:var(--brand); letter-spacing:.06em; margin-bottom:13px; }
+    .premium-name { font-family:'Outfit',sans-serif; font-size:1.22rem; font-weight:700; color:var(--dark-700); margin-bottom:9px; }
+    .premium-desc { font-size:0.88rem; line-height:1.6; color:var(--gray-500); margin-bottom:20px; }
+    .premium-benefit { display:flex; align-items:center; gap:8px; font-size:0.85rem; font-weight:600; color:var(--gray-500); padding-top:16px; border-top:1px solid var(--gray-100); }
+    .premium-benefit svg { flex-shrink:0; }
+    .premium-footer { text-align:center; margin-top:52px; }
+
+    /* ============================================================
+       CALLOUT
+    ============================================================ */
+    .callout { position:relative; overflow:hidden; }
+    .callout-bg { position:relative; min-height:340px; display:flex; align-items:center; }
+    .callout-bg img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; }
+    .callout-overlay { position:absolute; inset:0; background:linear-gradient(to right,rgba(0,0,0,.88) 0%,rgba(120,18,22,.62) 50%,rgba(0,0,0,.78) 100%); }
+    .callout-content { position:relative; z-index:2; text-align:center; padding:80px 24px; width:100%; }
+    .callout-quote { color:#fff; max-width:760px; margin:0 auto 18px; }
+    .callout-attr  { font-size:0.85rem; font-weight:600; color:var(--brand-light); letter-spacing:.12em; text-transform:uppercase; }
+
+    /* ============================================================
+       DIFFERENTIALS
+    ============================================================ */
+    /* Empresas section */
+    .empresas { padding:96px 0 116px; background:#0D0D0D; position:relative; overflow:hidden; }
+    .empresas::before { content:''; position:absolute; top:-20%; right:-10%; width:55%; aspect-ratio:1; background:radial-gradient(ellipse,rgba(184,32,37,.12) 0%,transparent 65%); pointer-events:none; }
+    .empresas .section-eyebrow { color:var(--brand-light); }
+    .empresas .section-title  { color:#fff; }
+    .empresas-bullets { display:flex; gap:36px; justify-content:center; flex-wrap:wrap; margin-bottom:60px; }
+    .emp-bullet { display:flex; gap:10px; align-items:flex-start; max-width:260px; }
+    .emp-bullet-dot { width:5px; height:5px; background:var(--brand); border-radius:50%; flex-shrink:0; margin-top:8px; }
+    .emp-bullet-text { font-size:.88rem; color:rgba(255,255,255,.78); line-height:1.55; }
+    .emp-cards { display:grid; grid-template-columns:1fr 1.08fr 1fr; gap:18px; align-items:start; }
+    .emp-card { border-radius:var(--radius-xl); padding:34px 28px 28px; display:flex; flex-direction:column; gap:14px; }
+    .emp-card-side { background:#1a1a1a; border:1px solid rgba(255,255,255,.08); }
+    .emp-card-featured { background:#111; box-shadow:0 24px 64px rgba(0,0,0,.5); transform:translateY(-18px); border:1px solid rgba(255,255,255,.12); }
+    .emp-card-name { font-family:'Outfit',sans-serif; font-size:1.15rem; font-weight:800; margin-bottom:2px; }
+    .emp-card-side .emp-card-name { color:#fff; }
+    .emp-card-featured .emp-card-name { color:var(--brand-light); }
+    .emp-card-body { font-size:.87rem; line-height:1.62; flex:1; }
+    .emp-card-side .emp-card-body { color:rgba(255,255,255,.76); }
+    .emp-card-featured .emp-card-body { color:rgba(255,255,255,.65); }
+    .emp-checks { display:flex; flex-direction:column; gap:13px; flex:1; }
+    .emp-check { display:flex; gap:10px; align-items:flex-start; font-size:.86rem; line-height:1.55; color:rgba(255,255,255,.65); }
+    .emp-check-ico { width:17px; height:17px; background:var(--brand-subtle); border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:2px; }
+    .btn-emp { display:inline-flex; align-items:center; justify-content:center; padding:12px 22px; border-radius:var(--radius-full); font-family:'Plus Jakarta Sans',sans-serif; font-size:.83rem; font-weight:700; transition:all .2s; cursor:pointer; text-decoration:none; border:none; margin-top:6px; }
+    .btn-emp-outline { background:transparent; color:rgba(255,255,255,.7); border:1.5px solid rgba(255,255,255,.18); }
+    .btn-emp-outline:hover { background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.38); color:#fff; }
+    .btn-emp-red { background:var(--brand); color:#fff; }
+    .btn-emp-red:hover { background:var(--brand-dark); }
+
+    /* ============================================================
+       RATING
+    ============================================================ */
+    .rating-section  { padding:88px 0; background:#111; }
+    .rating-box      { max-width:760px; margin:0 auto; text-align:center; }
+    .clients-eyebrow { display:block; font-size:0.75rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--brand-light); margin-bottom:16px; }
+    .clients-title   { font-family:'Outfit',sans-serif; font-size:clamp(22px,3vw,38px); font-weight:800; color:#fff; line-height:1.2; margin-bottom:10px; }
+    .clients-sub     { font-size:0.92rem; color:rgba(255,255,255,.5); margin-bottom:40px; }
+    .clients-logos-wrap { max-width:760px; margin:0 auto; border-radius:20px; overflow:hidden; height:180px; background:linear-gradient(90deg,rgba(255,255,255,.04) 25%,rgba(255,255,255,.08) 50%,rgba(255,255,255,.04) 75%); background-size:1200px 100%; animation:shimmer 1.6s infinite linear; }
+
+    /* ============================================================
+       CONTACT
+    ============================================================ */
+    .contact { padding:96px 0; background:var(--dark-800); }
+    .contact .section-eyebrow { color:var(--brand-light); }
+    .contact .section-title   { color:#fff; }
+    .contact-grid  { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start; margin-top:56px; }
+    .contact-list  { display:flex; flex-direction:column; gap:22px; }
+    .contact-item  { display:flex; align-items:flex-start; gap:14px; }
+    .contact-icon  { width:44px; height:44px; background:rgba(184,32,37,.1); border-radius:var(--radius-md); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+    .contact-label { font-size:0.74rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gray-500); margin-bottom:3px; }
+    .contact-value { font-size:.98rem; font-weight:600; color:#fff; }
+    .contact-box   { background:var(--dark-600); border:1px solid var(--dark-500); border-radius:var(--radius-xl); padding:40px 36px; text-align:center; }
+    .contact-box-title { font-family:'Outfit',sans-serif; font-size:1.35rem; font-weight:700; color:#fff; margin-bottom:10px; }
+    .contact-box-sub   { font-size:0.88rem; color:var(--gray-400); margin-bottom:26px; line-height:1.5; }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    .footer { background:var(--dark-900); padding:72px 0 32px; border-top:1px solid var(--dark-600); }
+    .footer-grid   { display:grid; grid-template-columns:1.8fr 1fr 1fr 1fr; gap:48px; margin-bottom:52px; }
+    .footer-desc   { font-size:0.86rem; line-height:1.6; color:var(--gray-500); margin-top:10px; max-width:240px; }
+    .footer-socials { display:flex; gap:10px; margin-top:18px; }
+    .footer-social  { width:36px; height:36px; background:var(--dark-600); border-radius:var(--radius-sm); display:flex; align-items:center; justify-content:center; color:var(--gray-400); transition:all .2s; }
+    .footer-social:hover { background:var(--brand); color:#fff; }
+    .footer-col-h   { font-size:0.78rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:var(--gray-400); margin-bottom:18px; }
+    .footer-links   { display:flex; flex-direction:column; gap:11px; }
+    .footer-link    { font-size:0.86rem; color:var(--gray-500); cursor:pointer; transition:color .2s; }
+    .footer-link:hover { color:#fff; }
+    .footer-contact-item { display:flex; align-items:flex-start; gap:9px; font-size:0.86rem; color:var(--gray-500); margin-bottom:12px; line-height:1.4; }
+    .footer-contact-item svg { flex-shrink:0; margin-top:2px; }
+    .footer-bottom { border-top:1px solid var(--dark-600); padding-top:26px; display:flex; justify-content:space-between; align-items:center; gap:16px; }
+    .footer-copy   { font-size:0.78rem; color:var(--gray-500); }
+    .footer-copy b { color:var(--brand); font-weight:700; }
+
+    /* ============================================================
+       WHATSAPP FLOAT
+    ============================================================ */
+    .wpp-float  { position:fixed; bottom:28px; right:28px; z-index:95; width:58px; height:58px; background:#25D366; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 6px 24px rgba(37,211,102,.38); transition:transform .25s var(--ease); }
+    .wpp-float:hover { transform:scale(1.1); }
+    .wpp-pulse  { position:absolute; inset:0; border-radius:50%; background:#25D366; animation:wppPulse 2.8s ease-in-out infinite; z-index:-1; }
+    @keyframes wppPulse { 0%{transform:scale(1);opacity:.6}70%{transform:scale(1.6);opacity:0}100%{transform:scale(1.6);opacity:0} }
+
+    /* ============================================================
+       MODAL FUNIL
+    ============================================================ */
+    .modal-bg   { position:fixed; inset:0; z-index:200; background:rgba(0,0,0,.75); backdrop-filter:blur(6px); display:none; align-items:center; justify-content:center; padding:20px; }
+    .modal-bg.open { display:flex; }
+    .modal-box  { background:#1a1a1a; border-radius:var(--radius-xl); width:100%; max-width:468px; max-height:92vh; overflow-y:auto; position:relative; border:1px solid rgba(255,255,255,.08); }
+    .modal-head { padding:24px 24px 0; display:flex; justify-content:space-between; align-items:center; }
+    .modal-logo { font-family:'Outfit',sans-serif; font-size:1.15rem; font-weight:800; color:var(--brand); }
+    .modal-close-btn { width:33px; height:33px; border-radius:50%; background:rgba(255,255,255,.08); display:flex; align-items:center; justify-content:center; cursor:pointer; transition:background .2s; color:rgba(255,255,255,.5); flex-shrink:0; }
+    .modal-close-btn:hover { background:rgba(255,255,255,.15); }
+    .modal-progress { display:flex; gap:5px; padding:16px 24px 0; }
+    .modal-prog-bar { flex:1; height:3px; background:rgba(255,255,255,.12); border-radius:2px; overflow:hidden; }
+    .modal-prog-fill { height:100%; width:0; background:var(--brand); transition:width .35s var(--ease-out); }
+    .modal-prog-bar.done .modal-prog-fill   { width:100%; }
+    .modal-prog-bar.active .modal-prog-fill { width:100%; }
+    .modal-body { padding:24px 24px 28px; }
+    .modal-step { display:none; }
+    .modal-step.active { display:block; }
+    .modal-step-eye   { font-size:0.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--brand); margin-bottom:5px; }
+    .modal-step-title { font-family:'Outfit',sans-serif; font-size:1.32rem; font-weight:700; color:#fff; margin-bottom:5px; }
+    .modal-step-sub   { font-size:0.85rem; color:rgba(255,255,255,.55); margin-bottom:20px; }
+    .modal-field  { margin-bottom:14px; }
+    .modal-label  { display:block; font-size:0.8rem; font-weight:600; color:rgba(255,255,255,.65); margin-bottom:6px; }
+    .modal-input  { width:100%; padding:12px 15px; border:1.5px solid rgba(255,255,255,.12); border-radius:var(--radius-md); font-size:0.9rem; font-family:'Plus Jakarta Sans',sans-serif; transition:border-color .2s,box-shadow .2s; outline:none; color:#fff; background:#2a2a2a; }
+    .modal-input:focus { border-color:var(--brand); box-shadow:0 0 0 3px rgba(184,32,37,.15); }
+    .modal-opts   { display:flex; flex-direction:column; gap:9px; }
+    .modal-opt    { padding:12px 15px; border:1.5px solid rgba(255,255,255,.1); border-radius:var(--radius-md); cursor:pointer; font-size:0.88rem; font-weight:500; color:rgba(255,255,255,.8); transition:all .2s; background:#2a2a2a; text-align:left; }
+    .modal-opt:hover    { border-color:var(--brand); color:var(--brand-light); background:rgba(184,32,37,.12); }
+    .modal-opt.selected { border-color:var(--brand); color:var(--brand-light); background:rgba(184,32,37,.12); font-weight:700; }
+    .modal-next { width:100%; margin-top:18px; padding:14px; font-size:0.92rem; }
+    .modal-success-wrap { text-align:center; padding:12px 0; }
+    .modal-success-icon { width:68px; height:68px; background:rgba(37,211,102,.1); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 18px; }
+    .modal-success-title { font-family:'Outfit',sans-serif; font-size:1.45rem; font-weight:700; color:#fff; margin-bottom:8px; }
+    .modal-success-text  { font-size:0.88rem; color:rgba(255,255,255,.55); margin-bottom:24px; line-height:1.5; }
+    .modal-wpp-btn { width:100%; justify-content:center; padding:14px; font-size:.9rem; }
+
+    /* ============================================================
+       PRODUTOS PAGE (SPA — shop layout com placeholders)
+    ============================================================ */
+    #page-produtos { min-height:100vh; background:#f5f5f5; }
+    .shop-header { background:#111; padding:48px 0 40px; border-bottom:1px solid rgba(255,255,255,.06); }
+    .shop-header-inner { max-width:1200px; margin:0 auto; padding:0 32px; }
+    .shop-breadcrumb { display:flex; align-items:center; gap:8px; font-size:0.78rem; color:rgba(255,255,255,.4); margin-bottom:18px; }
+    .shop-breadcrumb span { cursor:pointer; transition:color .2s; }
+    .shop-breadcrumb span:hover { color:var(--brand-light); }
+    .shop-breadcrumb-sep { font-size:0.7rem; color:rgba(255,255,255,.2); }
+    .shop-title { font-family:'Outfit',sans-serif; font-size:clamp(26px,3.5vw,42px); font-weight:800; color:#fff; margin-bottom:6px; }
+    .shop-subtitle { font-size:0.9rem; color:rgba(255,255,255,.45); }
+
+    .shop-toolbar { background:#fff; border-bottom:1px solid #e8e8e8; position:sticky; top:0; z-index:50; }
+    .shop-toolbar-inner { max-width:1200px; margin:0 auto; padding:0 32px; display:flex; align-items:center; gap:16px; height:58px; }
+    .shop-search-ph { flex:1; max-width:280px; height:36px; background:#f4f4f4; border-radius:8px; display:flex; align-items:center; padding:0 14px; gap:8px; }
+    .shop-search-ph-bar { flex:1; height:10px; border-radius:4px; }
+    .shop-filter-pills { display:flex; gap:8px; flex:1; }
+    .shop-pill { height:32px; border-radius:20px; }
+    .shop-sort-ph { height:32px; width:140px; border-radius:8px; margin-left:auto; }
+    .shop-count-ph { height:14px; width:80px; border-radius:4px; }
+
+    .shop-body { max-width:1200px; margin:0 auto; padding:36px 32px 80px; display:grid; grid-template-columns:220px 1fr; gap:32px; align-items:start; }
+    .shop-sidebar { background:#fff; border-radius:14px; border:1px solid #e8e8e8; padding:24px; position:sticky; top:70px; }
+    .shop-sidebar-section { margin-bottom:28px; }
+    .shop-sidebar-section:last-child { margin-bottom:0; }
+    .shop-sidebar-title { height:12px; border-radius:4px; width:60%; margin-bottom:16px; }
+    .shop-sidebar-item { height:10px; border-radius:4px; margin-bottom:10px; }
+    .shop-sidebar-item:nth-child(2) { width:80%; }
+    .shop-sidebar-item:nth-child(3) { width:65%; }
+    .shop-sidebar-item:nth-child(4) { width:75%; }
+    .shop-sidebar-item:nth-child(5) { width:55%; }
+    .shop-sidebar-divider { border:none; border-top:1px solid #f0f0f0; margin:20px 0; }
+
+    .shop-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .shop-card { background:#fff; border-radius:14px; border:1px solid #ebebeb; overflow:hidden; transition:box-shadow .25s,transform .25s; }
+    .shop-card:hover { box-shadow:0 8px 32px rgba(0,0,0,.1); transform:translateY(-3px); }
+    .shop-card-img-ph { aspect-ratio:1/1; width:100%; }
+    .shop-card-body { padding:16px 18px 20px; }
+    .shop-card-tag { height:10px; width:40%; border-radius:10px; margin-bottom:12px; }
+    .shop-card-title { height:14px; border-radius:4px; margin-bottom:8px; }
+    .shop-card-title-2 { height:14px; width:60%; border-radius:4px; margin-bottom:14px; }
+    .shop-card-price { height:18px; width:35%; border-radius:4px; margin-bottom:18px; }
+    .shop-card-btn { height:36px; border-radius:8px; width:100%; }
+
+    @keyframes shimmer { 0%{background-position:-600px 0} 100%{background-position:600px 0} }
+    .ph { background:linear-gradient(90deg,#ebebeb 25%,#d8d8d8 50%,#ebebeb 75%); background-size:1200px 100%; animation:shimmer 1.6s infinite linear; }
+    .ph-dark { background:linear-gradient(90deg,rgba(255,255,255,.05) 25%,rgba(255,255,255,.1) 50%,rgba(255,255,255,.05) 75%); background-size:1200px 100%; animation:shimmer 1.6s infinite linear; }
+
+    @media(max-width:1024px) { .shop-body { grid-template-columns:1fr; } .shop-sidebar { display:none; } .shop-grid { grid-template-columns:repeat(2,1fr); } }
+    @media(max-width:600px)  { .shop-grid { grid-template-columns:1fr; } .shop-toolbar-inner { gap:10px; } .shop-filter-pills { display:none; } }
+
+    /* ============================================================
+       SCHEDULING PAGE (SPA)
+    ============================================================ */
+    #page-agendamento { min-height:calc(100vh - 112px); background:#0D0D0D; }
+    .sched-hero { background:linear-gradient(135deg,var(--dark-800) 0%,var(--dark-700) 100%); padding:72px 24px; text-align:center; }
+    .sched-hero-eye   { display:block; font-size:0.72rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--brand-light); margin-bottom:14px; }
+    .sched-hero-title { font-family:'Outfit',sans-serif; font-size:clamp(26px,4vw,46px); font-weight:800; color:#fff; margin-bottom:10px; }
+    .sched-hero-sub   { font-size:.98rem; color:var(--gray-400); max-width:480px; margin:0 auto; }
+    .sched-content { max-width:760px; margin:0 auto; padding:60px 24px; }
+    .sched-card { background:#1a1a1a; border-radius:var(--radius-xl); border:2px dashed rgba(255,255,255,.1); padding:72px 36px; text-align:center; }
+    .sched-cal-icon { width:76px; height:76px; background:var(--brand-subtle); border-radius:var(--radius-xl); display:flex; align-items:center; justify-content:center; margin:0 auto 24px; }
+    .sched-soon { display:inline-block; padding:5px 15px; background:rgba(245,158,11,.1); border:1px solid rgba(245,158,11,.28); border-radius:var(--radius-full); font-size:0.72rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#B45309; margin-bottom:18px; }
+    .sched-title { font-family:'Outfit',sans-serif; font-size:1.75rem; font-weight:700; color:#fff; margin-bottom:11px; }
+    .sched-sub   { font-size:.96rem; color:rgba(255,255,255,.55); max-width:400px; margin:0 auto 32px; line-height:1.6; }
+    /* unit selector */
+    .sched-unit-step { margin-bottom:36px; text-align:left; }
+    .sched-step-label { display:block; font-size:0.72rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:rgba(255,255,255,.38); margin-bottom:10px; }
+    .sched-unit-select-wrap { position:relative; }
+    .sched-unit-select-wrap svg { position:absolute; right:14px; top:50%; transform:translateY(-50%); pointer-events:none; }
+    .sched-unit-select { width:100%; appearance:none; -webkit-appearance:none; background:#252525; border:1.5px solid rgba(255,255,255,.1); border-radius:12px; padding:14px 44px 14px 16px; font-family:'Plus Jakarta Sans',sans-serif; font-size:0.92rem; font-weight:600; color:#fff; cursor:pointer; transition:border-color .2s,box-shadow .2s; outline:none; }
+    .sched-unit-select:hover { border-color:rgba(184,32,37,.4); }
+    .sched-unit-select:focus { border-color:var(--brand); box-shadow:0 0 0 3px rgba(184,32,37,.15); }
+    .sched-unit-select option { background:#1a1a1a; color:#fff; font-weight:600; }
+
+    /* wireframe calendar */
+    .cal-wire  { max-width:440px; margin:0 auto 36px; border:1px solid rgba(255,255,255,.1); border-radius:var(--radius-lg); overflow:hidden; opacity:.45; }
+    .cal-wire-head { background:#2a2a2a; padding:11px 15px; display:flex; justify-content:space-between; align-items:center; }
+    .cal-wire-month { font-size:0.88rem; font-weight:700; color:#fff; }
+    .cal-wire-nav   { display:flex; gap:6px; }
+    .cal-wire-btn   { width:26px; height:26px; background:#3a3a3a; border-radius:5px; }
+    .cal-days-h { display:grid; grid-template-columns:repeat(7,1fr); gap:3px; padding:8px 8px 0; }
+    .cal-dh     { text-align:center; font-size:0.68rem; font-weight:600; color:rgba(255,255,255,.4); padding:3px; }
+    .cal-days   { display:grid; grid-template-columns:repeat(7,1fr); gap:3px; padding:3px 8px 10px; }
+    .cal-d      { aspect-ratio:1; border-radius:5px; background:#2a2a2a; display:flex; align-items:center; justify-content:center; font-size:0.75rem; font-weight:500; color:rgba(255,255,255,.4); }
+    .cal-d.sel  { background:var(--brand); color:#fff; font-weight:700; }
+    .cal-d.emp  { background:transparent; }
+
+    /* ============================================================
+       UNITS PAGES
+    ============================================================ */
+    #page-unidades { background:#0D0D0D; min-height:calc(100vh - 112px); }
+    .units-content { max-width:1100px; margin:0 auto; padding:56px 24px; }
+    .units-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
+    .unit-card { background:#1a1a1a; border-radius:var(--radius-xl); border:1px solid rgba(255,255,255,.07); overflow:hidden; transition:transform .3s var(--ease),box-shadow .3s var(--ease); display:flex; flex-direction:column; }
+    .unit-card:hover { transform:translateY(-5px); box-shadow:0 16px 40px rgba(0,0,0,.4),0 0 0 1px rgba(184,32,37,.15); }
+    .unit-card-top { background:var(--dark-700); padding:22px 26px; display:flex; justify-content:space-between; align-items:flex-start; }
+    .unit-num { font-family:'Outfit',sans-serif; font-size:2.8rem; font-weight:800; color:rgba(184,32,37,.22); line-height:1; }
+    .unit-city-badge { background:rgba(184,32,37,.15); border:1px solid rgba(184,32,37,.28); border-radius:var(--radius-full); padding:4px 12px; font-size:0.7rem; font-weight:700; color:var(--brand-light); letter-spacing:.06em; text-transform:uppercase; }
+    .unit-card-body { padding:22px 26px; flex:1; }
+    .unit-name { font-family:'Outfit',sans-serif; font-size:1.35rem; font-weight:700; color:#fff; margin-bottom:5px; }
+    .unit-ref  { font-size:0.84rem; color:rgba(255,255,255,.5); margin-bottom:16px; }
+    .unit-phone-row { display:flex; align-items:center; gap:8px; font-size:.9rem; font-weight:600; color:rgba(255,255,255,.75); }
+    .unit-card-footer { padding:16px 26px 24px; display:flex; gap:10px; flex-wrap:wrap; }
+    .btn-wpp-sm { display:inline-flex; align-items:center; gap:6px; padding:10px 17px; background:#25D366; color:#fff; font-family:'Plus Jakarta Sans',sans-serif; font-size:.81rem; font-weight:700; border-radius:var(--radius-full); transition:all .2s; border:none; cursor:pointer; text-decoration:none; }
+    .btn-wpp-sm:hover { background:#1DA955; }
+    .btn-unit-sm { display:inline-flex; align-items:center; gap:6px; padding:10px 17px; background:transparent; color:rgba(255,255,255,.7); font-family:'Plus Jakarta Sans',sans-serif; font-size:.81rem; font-weight:700; border-radius:var(--radius-full); border:1.5px solid rgba(255,255,255,.18); transition:all .2s; cursor:pointer; }
+    .btn-unit-sm:hover { border-color:var(--brand); color:var(--brand-light); }
+    /* Unit detail page */
+    .unit-detail-top { background:linear-gradient(135deg,var(--dark-800) 0%,var(--dark-700) 100%); padding:40px 24px 54px; }
+    .unit-breadcrumb { max-width:1100px; margin:0 auto 20px; }
+    .unit-breadcrumb span { font-size:.84rem; font-weight:600; color:var(--gray-400); cursor:pointer; transition:color .2s; display:inline-flex; align-items:center; gap:6px; }
+    .unit-breadcrumb span:hover { color:#fff; }
+    .unit-detail-inner { max-width:1100px; margin:0 auto; }
+    .unit-detail-eye  { display:block; font-size:.7rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--brand-light); margin-bottom:9px; }
+    .unit-detail-h1   { font-family:'Outfit',sans-serif; font-size:clamp(26px,4vw,46px); font-weight:800; color:#fff; margin-bottom:5px; letter-spacing:-0.02em; }
+    .unit-detail-city { font-size:.95rem; color:var(--gray-400); }
+    .unit-detail-body { max-width:1100px; margin:0 auto; padding:48px 24px; background:#0D0D0D; min-height:calc(100vh - 300px); }
+    .unit-detail-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:24px; }
+    .unit-info-box  { background:var(--dark-700); border-radius:var(--radius-xl); padding:26px 26px 22px; border:1px solid var(--dark-500); }
+    .unit-info-box-h { font-family:'Outfit',sans-serif; font-size:1.02rem; font-weight:700; color:#fff; margin-bottom:18px; padding-bottom:13px; border-bottom:1px solid var(--dark-500); }
+    .unit-info-row { display:flex; align-items:flex-start; gap:12px; margin-bottom:16px; }
+    .unit-info-row:last-child { margin-bottom:0; }
+    .unit-info-ico  { width:36px; height:36px; background:rgba(184,32,37,.1); border-radius:var(--radius-sm); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+    .unit-info-lbl  { font-size:.7rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gray-500); margin-bottom:2px; }
+    .unit-info-val  { font-size:.9rem; font-weight:600; color:#fff; }
+    .unit-wpp-box   { background:var(--dark-600); border-radius:var(--radius-xl); padding:26px; border:1px solid var(--dark-500); text-align:center; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:13px; }
+    .unit-wpp-box-h   { font-family:'Outfit',sans-serif; font-size:1.05rem; font-weight:700; color:#fff; }
+    .unit-wpp-box-sub { font-size:.84rem; color:var(--gray-400); line-height:1.5; }
+    .unit-services-box { background:#1a1a1a; border-radius:var(--radius-xl); border:1px solid rgba(255,255,255,.07); padding:26px; }
+    .unit-services-h { font-family:'Outfit',sans-serif; font-size:1.02rem; font-weight:700; color:#fff; margin-bottom:15px; }
+    .unit-chips  { display:flex; flex-wrap:wrap; gap:9px; }
+    .unit-chip   { padding:7px 15px; background:var(--brand-subtle); border:1px solid rgba(184,32,37,.18); border-radius:var(--radius-full); font-size:.82rem; font-weight:600; color:var(--brand-dark); }
+    .map-hold    { width:100%; aspect-ratio:16/9; max-height:220px; background:#1a1a1a; border-radius:var(--radius-lg); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:rgba(255,255,255,.35); font-size:.82rem; border:2px dashed rgba(255,255,255,.1); margin-top:24px; }
+
+    /* ============================================================
+       RESPONSIVE — TABLET
+    ============================================================ */
+    @media(max-width:1024px) {
+      .stats-grid  { grid-template-columns:repeat(2,1fr); }
+      .stat-item:nth-child(2)  { border-right:none; }
+      .stat-item:nth-child(3),
+      .stat-item:nth-child(4)  { border-top:1px solid var(--dark-500); }
+      .footer-grid { grid-template-columns:1fr 1fr; gap:32px; }
+      .emp-cards   { grid-template-columns:1fr; }
+      .emp-card-featured { transform:none; }
+      .contact-grid { grid-template-columns:1fr; gap:36px; }
+    }
+
+    /* ============================================================
+       RESPONSIVE — MOBILE
+    ============================================================ */
+    @media(max-width:768px) {
+      .topbar, .nav, .header-cta { display:none; }
+      .hamburger { display:flex; }
+      .mob-overlay { display:block; }
+      .hero { min-height:88vh; }
+      .hero-content { padding:80px 20px 60px; }
+      .hero-actions { flex-direction:column; }
+      .hero-actions .btn-primary,
+      .hero-actions .btn-secondary { width:100%; justify-content:center; padding:16px 24px; }
+      .services-grid, .premium-grid, .produtos-grid { grid-template-columns:1fr; }
+      .units-grid { grid-template-columns:1fr; }
+      .unit-detail-grid { grid-template-columns:1fr; }
+      .footer-grid { grid-template-columns:1fr; gap:24px; }
+      .footer-bottom { flex-direction:column; text-align:center; }
+      .callout-content { padding:60px 20px; }
+      .sched-card { padding:48px 20px; }
+      .stats-grid { grid-template-columns:repeat(2,1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<!--
+  📁 ARQUIVOS NECESSÁRIOS NA MESMA PASTA DESTE HTML:
+  ─────────────────────────────────────────────────
+  • IMAGEM1.png  → Hero desktop  (1920×1080)
+  • IMAGEM2.png  → Hero mobile   (1080×1440)
+  • IMAGEM3.png  → Lavagem Simples card  (1200×800)
+  • IMAGEM4.png  → Lavagem Jet Cera card (1200×800)
+  • IMAGEM5.png  → Lavagem com Cera card (1200×800)
+  • IMAGEM6.png  → Polimento card         (1200×800)
+  • IMAGEM7.png  → Vitrificação card      (1200×800)
+  • IMAGEM8.png  → Cristalização card     (1200×800)
+  • IMAGEM9.png  → Callout panorâmico    (2400×1030)
+
+  Coloque os arquivos com o nome EXATO e recarregue (F5) — carregam sozinhos.
+  ⚠️ Atualize os placeholders [TELEFONE], [ENDEREÇO], [HORÁRIO], [WHATSAPP] no HTML.
+  ⚠️ Atualize os números de stats na seção STATS abaixo.
+-->
+
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <div class="logo" data-nav="inicio" role="button" tabindex="0" aria-label="Fussis Lava Car — Início">
+      <img src="logo.png" alt="Fussis Lava Car">
+    </div>
+    <nav class="nav" aria-label="Navegação principal">
+      <span class="nav-link active" data-nav="inicio">Início</span>
+      <span class="nav-link" data-nav="servicos">Serviços</span>
+      <span class="nav-link" data-nav="produtos">Produtos</span>
+      <div class="nav-dropdown">
+        <span class="nav-link nav-dd-trigger" id="nav-unidades-btn" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false">
+          Unidades
+          <svg class="dd-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </span>
+        <div class="nav-dd-panel" id="nav-unidades-panel" role="menu">
+          <a href="https://www.google.com/maps/place/Fussi's+Lava+R%C3%A1pido+Jardim+do+Trevo/@-22.93261,-47.070456,15z/data=!4m6!3m5!1s0x94c8c8d9eae7b04f:0xb2cab7aeb186e98d!8m2!3d-22.9326104!4d-47.0704563!16s%2Fg%2F1s04hss2b?hl=pt-PT&entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="nav-dd-item" role="menuitem">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Jardim do Trevo
+          </a>
+          <a href="https://www.google.com/maps/place/Fussi's+Lava+R%C3%A1pido+Sam's+Club+Campinas/@-22.861012,-47.023192,13z/data=!4m6!3m5!1s0x94c8c5c36d4276bd:0x17d289f31241c9d0!8m2!3d-22.8610123!4d-47.023192!16s%2Fg%2F11mhg0g9w7?hl=pt-BR&entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="nav-dd-item" role="menuitem">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Sam's Club
+          </a>
+          <a href="https://www.google.com/maps/place/Fussi's+Lava+R%C3%A1pido+Plaza+Galeria+Office+Campinas/@-22.865877,-47.022924,16z/data=!4m6!3m5!1s0x94c8c5588f416d6b:0xd10f746bc268e9e7!8m2!3d-22.8658769!4d-47.0229239!16s%2Fg%2F11ns9zvhtr?hl=pt-BR&entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="nav-dd-item" role="menuitem">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Plaza (Galleria)
+          </a>
+        </div>
+      </div>
+      <span class="nav-link" data-nav="agendamento">Agendamento</span>
+      <span class="nav-link" data-nav="contato">Contato</span>
+    </nav>
+    <button class="btn-primary header-cta" id="openModal">Agendar Lavagem</button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ════════════════════════════════════════
+     MAIN SITE
+════════════════════════════════════════ -->
+<div id="main-site">
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg" data-name="IMAGEM1">
+      <picture>
+        <source srcset="IMAGEM2.png" media="(max-width:768px)">
+        <img src="IMAGEM1.png" alt="Fussis Lava Rápido — fachada profissional" loading="eager" fetchpriority="high" onerror="this.classList.add('img-missing')">
+      </picture>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-dot"></span>
+        Estética Automotiva Premium
+      </div>
+      <h1 class="hero-title">Seu carro no nível<br>que você merece</h1>
+      <p class="hero-sub">Lavagem profissional, produtos premium e atendimento dedicado para o seu veículo.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" id="openModal2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Agendar Lavagem
+        </button>
+        <button class="btn-secondary" data-scroll="servicos">
+          Conhecer Serviços
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="hero-scroll-line"></div>
+      <span class="hero-scroll-text">Scroll</span>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <!-- ⚠️ Atualize os números abaixo com os dados reais da Fussis -->
+  <section class="stats" aria-label="Números da Fussis">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item aos">
+          <span class="stat-number" data-target="10" data-suffix="+">10+</span>
+          <div class="stat-bar"></div>
+          <span class="stat-label">Anos de Mercado</span>
+        </div>
+        <div class="stat-item aos d1">
+          <span class="stat-number" data-target="5000" data-suffix="+">5.000+</span>
+          <div class="stat-bar"></div>
+          <span class="stat-label">Carros Atendidos</span>
+        </div>
+        <div class="stat-item aos d2">
+          <span class="stat-number" data-static="true">4,9★</span>
+          <div class="stat-bar"></div>
+          <span class="stat-label">Avaliação Google</span>
+        </div>
+        <div class="stat-item aos d3">
+          <span class="stat-number" data-target="6" data-suffix=" dias">6 dias</span>
+          <div class="stat-bar"></div>
+          <span class="stat-label">de Atendimento</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="servicos" aria-label="Serviços de lavagem">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-eyebrow">Nossos Serviços</span>
+        <h2 class="section-title">Lavagem e tratamentos para o seu veículo</h2>
+        <p class="lead-text">Da lavagem rápida aos tratamentos premium — tudo em um só lugar.</p>
+      </header>
+      <div class="services-grid">
+
+        <!-- Card 1 -->
+        <article class="service-card aos">
+          <div class="service-card-img" data-name="IMAGEM3">
+            <img src="IMAGEM3.png" alt="Lavagem Simples" loading="lazy" onerror="this.classList.add('img-missing')">
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10"/><path d="M12 6v6l4 2"/><polyline points="9 11 12 14 22 4"/></svg>
+            </div>
+            <h3 class="service-name">Lavagem Simples</h3>
+            <p class="service-desc">Limpeza completa da parte externa com produtos de qualidade. Ideal para manter o carro sempre apresentável.</p>
+            <button class="btn-primary service-cta" data-modal-service="Lavagem Simples">Agendar agora</button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="service-card aos d1">
+          <div class="service-card-img" data-name="IMAGEM4">
+            <img src="IMAGEM4.png" alt="Lavagem com Jet Cera" loading="lazy" onerror="this.classList.add('img-missing')">
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0014 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 01-11.91 4.97"/></svg>
+            </div>
+            <h3 class="service-name">Lavagem com Jet Cera</h3>
+            <p class="service-desc">Lavagem completa com aplicação de cera protetora a jato. Brilho e proteção imediatos para a pintura.</p>
+            <button class="btn-primary service-cta" data-modal-service="Lavagem com Jet Cera">Agendar agora</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="service-card aos d2">
+          <div class="service-card-img" data-name="IMAGEM5">
+            <img src="IMAGEM5.png" alt="Lavagem com Cera" loading="lazy" onerror="this.classList.add('img-missing')">
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3 class="service-name">Lavagem com Cera</h3>
+            <p class="service-desc">Lavagem completa com aplicação manual de cera para brilho duradouro e proteção superior da pintura.</p>
+            <button class="btn-primary service-cta" data-modal-service="Lavagem com Cera">Agendar agora</button>
+          </div>
+        </article>
+
+
+
+        <!-- Card Polimento -->
+        <article class="service-card service-card-light aos d3">
+          <div class="service-card-img" data-name="IMAGEM6">
+            <img src="IMAGEM6.png" alt="Polimento automotivo" loading="lazy" onerror="this.classList.add('img-missing')">
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <h3 class="service-name">Polimento</h3>
+            <p class="service-desc">Restaura o brilho original da pintura, eliminando riscos superficiais, oxidações e imperfeições.</p>
+            <button class="btn-primary service-cta" data-modal-service="Polimento">Agendar agora</button>
+          </div>
+        </article>
+
+        <!-- Card Vitrificação -->
+        <article class="service-card service-card-light aos d4">
+          <div class="service-card-img" data-name="IMAGEM7">
+            <img src="IMAGEM7.png" alt="Vitrificação cerâmica" loading="lazy" onerror="this.classList.add('img-missing')">
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            </div>
+            <h3 class="service-name">Vitrificação</h3>
+            <p class="service-desc">Camada cerâmica de alta durabilidade que protege a pintura contra raios UV, chuva ácida e contaminantes.</p>
+            <button class="btn-primary service-cta" data-modal-service="Vitrificação">Agendar agora</button>
+          </div>
+        </article>
+
+        <!-- Card Cristalização dos Vidros -->
+        <article class="service-card service-card-light aos d5">
+          <div class="service-card-img" data-name="IMAGEM8">
+            <img src="IMAGEM8.png" alt="Cristalização dos vidros" loading="lazy" onerror="this.classList.add('img-missing')">
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="service-name">Cristalização dos Vidros</h3>
+            <p class="service-desc">Tratamento que melhora a visibilidade e repele água dos vidros em dias de chuva, aumentando a segurança.</p>
+            <button class="btn-primary service-cta" data-modal-service="Cristalização dos Vidros">Agendar agora</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CALLOUT -->
+  <section class="callout" aria-hidden="true">
+    <div class="callout-bg" data-name="IMAGEM9">
+      <img src="IMAGEM9.png" alt="" loading="lazy" onerror="this.classList.add('img-missing')">
+      <div class="callout-overlay"></div>
+      <div class="callout-content">
+        <blockquote class="quote-mega callout-quote aos">"Cada detalhe<br>faz a diferença."</blockquote>
+        <p class="callout-attr">— Fussis Lava Rápido</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMPRESAS -->
+  <section class="empresas" aria-label="Serviços para Empresas">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-eyebrow">Soluções Corporativas</span>
+        <h2 class="section-title">Precisa de serviços personalizados<br>para sua Empresa?</h2>
+      </header>
+      <div class="empresas-bullets aos">
+        <div class="emp-bullet">
+          <span class="emp-bullet-dot"></span>
+          <p class="emp-bullet-text">Oferecemos recursos visados para facilitar o seu dia-a-dia, não se preocupe com a logística.</p>
+        </div>
+        <div class="emp-bullet">
+          <span class="emp-bullet-dot"></span>
+          <p class="emp-bullet-text">Nos adaptamos às suas necessidades, seja você uma empresa grande, média ou pequena.</p>
+        </div>
+      </div>
+      <div class="emp-cards">
+
+        <!-- InOffice -->
+        <div class="emp-card emp-card-side aos">
+          <p class="emp-card-name">InOffice</p>
+          <p class="emp-card-body">Oferecemos também a realização de nossos serviços no seu local, sem a necessidade da locomoção do seu carro.<br><br>Iremos até sua empresa já com os equipamentos necessários e realizaremos o serviço no local orientado!</p>
+          <a href="https://wa.me/[WHATSAPP]?text=Olá! Tenho interesse no serviço InOffice para minha empresa." class="btn-emp btn-emp-outline" target="_blank" rel="noopener">Contate-nos</a>
+        </div>
+
+        <!-- Adaptação (featured) -->
+        <div class="emp-card emp-card-featured aos d1">
+          <p class="emp-card-name">Adaptação</p>
+          <div class="emp-checks">
+            <div class="emp-check">
+              <div class="emp-check-ico"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <span>Com os serviços de InOffice e Leva e Trás conseguimos nos adaptar para atender as suas demandas, sejam elas de tempo, quantidade ou espaço.</span>
+            </div>
+            <div class="emp-check">
+              <div class="emp-check-ico"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <span>Os preços variam conforme a demanda de serviço, o lugar onde será prestado, e a frequência mensal do mesmo.</span>
+            </div>
+            <div class="emp-check">
+              <div class="emp-check-ico"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <span>Há anos trabalhamos com diversos tipos de empresas, tais como: Embrev, Localiza, Eaton, Yakult. Coletando grande experiência para lidar com diversas necessidades.</span>
+            </div>
+          </div>
+          <a href="https://wa.me/[WHATSAPP]?text=Olá! Gostaria de saber mais sobre os serviços para empresas da Fussis." class="btn-emp btn-emp-red" target="_blank" rel="noopener">Contate-nos</a>
+        </div>
+
+        <!-- Leva e Trás -->
+        <div class="emp-card emp-card-side aos d2">
+          <p class="emp-card-name">Leva e Trás</p>
+          <p class="emp-card-body">Não se preocupe em trazer os carros até nós. <strong style="color:#fff;">Vamos até você!</strong><br><br>Com nosso serviço de Leva e Trás nós pessoalmente iremos até a sua empresa buscar os automóveis, levaremos até nosso espaço e após concluído o serviço, retornaremos o carro para você.</p>
+          <a href="https://wa.me/[WHATSAPP]?text=Olá! Tenho interesse no serviço Leva e Trás para minha empresa." class="btn-emp btn-emp-outline" target="_blank" rel="noopener">Contate-nos</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTES -->
+  <section class="rating-section" aria-label="Clientes">
+    <div class="container">
+      <div class="rating-box aos">
+        <span class="clients-eyebrow">Nossos Clientes</span>
+        <h2 class="clients-title">Confiado por mais de 40 Empresas!</h2>
+        <p class="clients-sub">Talvez conheça alguns dos nossos clientes:</p>
+        <div class="clients-logos-wrap"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contato" aria-label="Contato">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-eyebrow">Fale Conosco</span>
+        <h2 class="section-title">Estamos prontos para atender você</h2>
+      </header>
+      <div class="contact-grid">
+        <div class="contact-list">
+          <div class="contact-item aos">
+            <div class="contact-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.22 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.22a16 16 0 006.86 6.86l.61-.61a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">Telefone</p>
+              <p class="contact-value">[TELEFONE]</p> <!-- ⚠️ Substituir -->
+            </div>
+          </div>
+          <div class="contact-item aos d1">
+            <div class="contact-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">Endereço</p>
+              <p class="contact-value">[ENDEREÇO]</p> <!-- ⚠️ Substituir -->
+            </div>
+          </div>
+          <div class="contact-item aos d2">
+            <div class="contact-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">Horário de Funcionamento</p>
+              <p class="contact-value">[HORÁRIO DE FUNCIONAMENTO]</p> <!-- ⚠️ Substituir -->
+            </div>
+          </div>
+        </div>
+        <div class="contact-box aos d1">
+          <p class="contact-box-title">Fale direto no WhatsApp</p>
+          <p class="contact-box-sub">Tire dúvidas, solicite orçamento ou agende sua lavagem rapidamente pelo WhatsApp.</p>
+          <a href="https://wa.me/[WHATSAPP]?text=Olá, gostaria de agendar uma lavagem na Fussis!" class="btn-wpp" style="display:inline-flex;"> <!-- ⚠️ Substituir [WHATSAPP] -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.565 4.147 1.55 5.887L.057 23.394a.75.75 0 00.92.92l5.506-1.493A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.784 9.784 0 01-5.004-1.374l-.36-.213-3.724 1.01 1.01-3.724-.213-.36A9.784 9.784 0 012.182 12C2.182 6.572 6.572 2.182 12 2.182S21.818 6.572 21.818 12 17.428 21.818 12 21.818z"/></svg>
+            Chamar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo" style="cursor:default;">
+            <img src="logo.png" alt="Fussis Lava Car">
+          </div>
+          <p class="footer-desc">Cuidado premium para o seu veículo. Lavagem profissional, produtos de qualidade e equipe especializada.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="footer-social" aria-label="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="https://wa.me/[WHATSAPP]" class="footer-social" aria-label="WhatsApp">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.565 4.147 1.55 5.887L.057 23.394a.75.75 0 00.92.92l5.506-1.493A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.784 9.784 0 01-5.004-1.374l-.36-.213-3.724 1.01 1.01-3.724-.213-.36A9.784 9.784 0 012.182 12C2.182 6.572 6.572 2.182 12 2.182S21.818 6.572 21.818 12 17.428 21.818 12 21.818z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-col-h">Navegação</p>
+          <ul class="footer-links">
+            <li><span class="footer-link" data-nav="inicio">Início</span></li>
+            <li><span class="footer-link" data-nav="servicos">Serviços</span></li>
+            <li><span class="footer-link" data-nav="produtos">Produtos</span></li>
+            <li><span class="footer-link" data-nav="unidades">Unidades</span></li>
+            <li><span class="footer-link" data-nav="agendamento">Agendamento</span></li>
+            <li><span class="footer-link" data-nav="contato">Contato</span></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-h">Serviços</p>
+          <ul class="footer-links">
+            <li><span class="footer-link">Lavagem Simples</span></li>
+            <li><span class="footer-link">Lavagem Jet Cera</span></li>
+            <li><span class="footer-link">Lavagem com Cera</span></li>
+            <li><span class="footer-link">Polimento</span></li>
+            <li><span class="footer-link">Vitrificação</span></li>
+            <li><span class="footer-link">Cristalização</span></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-h">Contato</p>
+          <div class="footer-contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.22 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.22a16 16 0 006.86 6.86l.61-.61a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            [TELEFONE]
+          </div>
+          <div class="footer-contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            [ENDEREÇO]
+          </div>
+          <div class="footer-contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            [HORÁRIO]
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 <b>Fussis Lava Rápido</b>. Todos os direitos reservados.</p>
+        <p class="footer-copy">Desenvolvido com cuidado.</p>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /main-site -->
+
+<!-- ════════════════════════════════════════
+     SCHEDULING PAGE (SPA)
+════════════════════════════════════════ -->
+<div id="page-produtos" style="display:none" aria-label="Página de Produtos">
+
+  <!-- Header da loja -->
+  <div class="shop-header">
+    <div class="shop-header-inner">
+      <nav class="shop-breadcrumb">
+        <span data-nav="inicio">Início</span>
+        <span class="shop-breadcrumb-sep">›</span>
+        <span style="color:rgba(255,255,255,.75)">Produtos</span>
+      </nav>
+      <h1 class="shop-title">Produtos &amp; Tratamentos</h1>
+      <p class="shop-subtitle">Em breve — catálogo completo disponível aqui.</p>
+    </div>
+  </div>
+
+  <!-- Barra de filtros (placeholder) -->
+  <div class="shop-toolbar">
+    <div class="shop-toolbar-inner">
+      <div class="shop-search-ph">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <div class="shop-search-ph-bar ph"></div>
+      </div>
+      <div class="shop-filter-pills">
+        <div class="shop-pill ph" style="width:80px"></div>
+        <div class="shop-pill ph" style="width:100px"></div>
+        <div class="shop-pill ph" style="width:72px"></div>
+        <div class="shop-pill ph" style="width:90px"></div>
+      </div>
+      <div class="shop-count-ph ph"></div>
+      <div class="shop-sort-ph ph"></div>
+    </div>
+  </div>
+
+  <!-- Corpo: sidebar + grid -->
+  <div class="shop-body">
+
+    <!-- Sidebar de filtros -->
+    <aside class="shop-sidebar">
+      <div class="shop-sidebar-section">
+        <div class="shop-sidebar-title ph"></div>
+        <div class="shop-sidebar-item ph"></div>
+        <div class="shop-sidebar-item ph"></div>
+        <div class="shop-sidebar-item ph"></div>
+        <div class="shop-sidebar-item ph"></div>
+        <div class="shop-sidebar-item ph"></div>
+      </div>
+      <hr class="shop-sidebar-divider">
+      <div class="shop-sidebar-section">
+        <div class="shop-sidebar-title ph" style="width:50%"></div>
+        <div class="shop-sidebar-item ph"></div>
+        <div class="shop-sidebar-item ph"></div>
+        <div class="shop-sidebar-item ph"></div>
+      </div>
+      <hr class="shop-sidebar-divider">
+      <div class="shop-sidebar-section">
+        <div class="shop-sidebar-title ph" style="width:70%"></div>
+        <div class="shop-sidebar-item ph"></div>
+        <div class="shop-sidebar-item ph"></div>
+        <div class="shop-sidebar-item ph"></div>
+        <div class="shop-sidebar-item ph"></div>
+      </div>
+    </aside>
+
+    <!-- Grid de produtos (placeholders) -->
+    <div class="shop-grid">
+
+      <!-- repete 9 cards placeholder -->
+      <article class="shop-card">
+        <div class="shop-card-img-ph ph"></div>
+        <div class="shop-card-body">
+          <div class="shop-card-tag ph"></div>
+          <div class="shop-card-title ph"></div>
+          <div class="shop-card-title-2 ph"></div>
+          <div class="shop-card-price ph"></div>
+          <div class="shop-card-btn ph"></div>
+        </div>
+      </article>
+      <article class="shop-card">
+        <div class="shop-card-img-ph ph"></div>
+        <div class="shop-card-body">
+          <div class="shop-card-tag ph"></div>
+          <div class="shop-card-title ph"></div>
+          <div class="shop-card-title-2 ph"></div>
+          <div class="shop-card-price ph"></div>
+          <div class="shop-card-btn ph"></div>
+        </div>
+      </article>
+      <article class="shop-card">
+        <div class="shop-card-img-ph ph"></div>
+        <div class="shop-card-body">
+          <div class="shop-card-tag ph"></div>
+          <div class="shop-card-title ph"></div>
+          <div class="shop-card-title-2 ph"></div>
+          <div class="shop-card-price ph"></div>
+          <div class="shop-card-btn ph"></div>
+        </div>
+      </article>
+      <article class="shop-card">
+        <div class="shop-card-img-ph ph"></div>
+        <div class="shop-card-body">
+          <div class="shop-card-tag ph"></div>
+          <div class="shop-card-title ph"></div>
+          <div class="shop-card-title-2 ph"></div>
+          <div class="shop-card-price ph"></div>
+          <div class="shop-card-btn ph"></div>
+        </div>
+      </article>
+      <article class="shop-card">
+        <div class="shop-card-img-ph ph"></div>
+        <div class="shop-card-body">
+          <div class="shop-card-tag ph"></div>
+          <div class="shop-card-title ph"></div>
+          <div class="shop-card-title-2 ph"></div>
+          <div class="shop-card-price ph"></div>
+          <div class="shop-card-btn ph"></div>
+        </div>
+      </article>
+      <article class="shop-card">
+        <div class="shop-card-img-ph ph"></div>
+        <div class="shop-card-body">
+          <div class="shop-card-tag ph"></div>
+          <div class="shop-card-title ph"></div>
+          <div class="shop-card-title-2 ph"></div>
+          <div class="shop-card-price ph"></div>
+          <div class="shop-card-btn ph"></div>
+        </div>
+      </article>
+      <article class="shop-card">
+        <div class="shop-card-img-ph ph"></div>
+        <div class="shop-card-body">
+          <div class="shop-card-tag ph"></div>
+          <div class="shop-card-title ph"></div>
+          <div class="shop-card-title-2 ph"></div>
+          <div class="shop-card-price ph"></div>
+          <div class="shop-card-btn ph"></div>
+        </div>
+      </article>
+      <article class="shop-card">
+        <div class="shop-card-img-ph ph"></div>
+        <div class="shop-card-body">
+          <div class="shop-card-tag ph"></div>
+          <div class="shop-card-title ph"></div>
+          <div class="shop-card-title-2 ph"></div>
+          <div class="shop-card-price ph"></div>
+          <div class="shop-card-btn ph"></div>
+        </div>
+      </article>
+      <article class="shop-card">
+        <div class="shop-card-img-ph ph"></div>
+        <div class="shop-card-body">
+          <div class="shop-card-tag ph"></div>
+          <div class="shop-card-title ph"></div>
+          <div class="shop-card-title-2 ph"></div>
+          <div class="shop-card-price ph"></div>
+          <div class="shop-card-btn ph"></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</div>
+
+<div id="page-agendamento" style="display:none" aria-label="Página de Agendamento">
+  <section class="sched-hero">
+    <span class="sched-hero-eye">Fussis Lava Rápido</span>
+    <h1 class="sched-hero-title">Sistema de Agendamento</h1>
+    <p class="sched-hero-sub">Agende sua lavagem de forma rápida e prática.</p>
+  </section>
+  <div class="sched-content">
+    <div class="sched-card">
+
+      <!-- Seleção de unidade -->
+      <div class="sched-unit-step">
+        <span class="sched-step-label">Escolha a unidade</span>
+        <div class="sched-unit-select-wrap">
+          <select id="sched-unit-select" class="sched-unit-select" onchange="selectSchedUnit(this.value)">
+            <option value="" disabled selected>Selecione uma unidade…</option>
+            <option value="Jardim do Trevo">Jardim do Trevo — Campinas, SP</option>
+            <option value="Sam's Club">Sam's Club — Campinas, SP</option>
+            <option value="Plaza Galleria">Plaza Galleria — Campinas, SP</option>
+          </select>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+
+      <div class="sched-cal-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="14" x2="8.01" y2="14"/><line x1="12" y1="14" x2="12.01" y2="14"/><line x1="16" y1="14" x2="16.01" y2="14"/><line x1="8" y1="18" x2="8.01" y2="18"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+      </div>
+      <span class="sched-soon">Em Breve</span>
+      <h2 class="sched-title">Agendamento Online</h2>
+      <p class="sched-sub">Em breve você poderá agendar sua lavagem diretamente aqui, escolhendo dia, horário e serviço.</p>
+      <!-- Wireframe calendar for visual reference -->
+      <div class="cal-wire" aria-hidden="true">
+        <div class="cal-wire-head">
+          <span class="cal-wire-month">Junho 2025</span>
+          <div class="cal-wire-nav"><div class="cal-wire-btn"></div><div class="cal-wire-btn"></div></div>
+        </div>
+        <div class="cal-days-h">
+          <div class="cal-dh">Dom</div><div class="cal-dh">Seg</div><div class="cal-dh">Ter</div>
+          <div class="cal-dh">Qua</div><div class="cal-dh">Qui</div><div class="cal-dh">Sex</div><div class="cal-dh">Sáb</div>
+        </div>
+        <div class="cal-days">
+          <div class="cal-d emp"></div><div class="cal-d emp"></div><div class="cal-d emp"></div>
+          <div class="cal-d emp"></div><div class="cal-d emp"></div><div class="cal-d emp"></div>
+          <div class="cal-d">1</div><div class="cal-d">2</div><div class="cal-d">3</div>
+          <div class="cal-d">4</div><div class="cal-d">5</div><div class="cal-d">6</div>
+          <div class="cal-d">7</div><div class="cal-d">8</div><div class="cal-d">9</div>
+          <div class="cal-d">10</div><div class="cal-d">11</div><div class="cal-d sel">12</div>
+          <div class="cal-d">13</div><div class="cal-d">14</div><div class="cal-d">15</div>
+          <div class="cal-d">16</div><div class="cal-d">17</div><div class="cal-d">18</div>
+          <div class="cal-d">19</div><div class="cal-d">20</div><div class="cal-d">21</div>
+          <div class="cal-d">22</div>
+        </div>
+      </div>
+      <a id="sched-wpp-link" href="https://wa.me/[WHATSAPP]?text=Olá! Gostaria de agendar uma lavagem na Fussis." class="btn-wpp" style="display:inline-flex;margin:0 auto;" target="_blank" rel="noopener"> <!-- ⚠️ Substituir [WHATSAPP] -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.565 4.147 1.55 5.887L.057 23.394a.75.75 0 00.92.92l5.506-1.493A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.784 9.784 0 01-5.004-1.374l-.36-.213-3.724 1.01 1.01-3.724-.213-.36A9.784 9.784 0 012.182 12C2.182 6.572 6.572 2.182 12 2.182S21.818 6.572 21.818 12 17.428 21.818 12 21.818z"/></svg>
+        Falar pelo WhatsApp para Agendar
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     UNIDADES — OVERVIEW (SPA)
+════════════════════════════════════════ -->
+<div id="page-unidades" style="display:none" aria-label="Nossas Unidades">
+  <section class="sched-hero">
+    <span class="sched-hero-eye">Fussis Lava Rápido</span>
+    <h1 class="sched-hero-title">Nossas Unidades</h1>
+    <p class="sched-hero-sub">3 unidades para atender você na região de Campinas.</p>
+  </section>
+  <div class="units-content">
+    <div class="units-grid">
+
+      <!-- Card 1: Jardim do Trevo -->
+      <article class="unit-card aos">
+        <div class="unit-card-top">
+          <span class="unit-num">01</span>
+          <span class="unit-city-badge">Campinas</span>
+        </div>
+        <div class="unit-card-body">
+          <h3 class="unit-name">Jardim do Trevo</h3>
+          <p class="unit-ref">Campinas &mdash; SP</p>
+          <div class="unit-phone-row">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.22 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.22a16 16 0 006.86 6.86l.61-.61a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            (19) 98999-7203
+          </div>
+        </div>
+        <div class="unit-card-footer">
+          <a href="https://wa.me/5519989997203?text=Olá! Gostaria de informações sobre a Fussis Jardim do Trevo." class="btn-wpp-sm" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.565 4.147 1.55 5.887L.057 23.394a.75.75 0 00.92.92l5.506-1.493A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.784 9.784 0 01-5.004-1.374l-.36-.213-3.724 1.01 1.01-3.724-.213-.36A9.784 9.784 0 012.182 12C2.182 6.572 6.572 2.182 12 2.182S21.818 6.572 21.818 12 17.428 21.818 12 21.818z"/></svg>
+            WhatsApp
+          </a>
+          <button class="btn-unit-sm" data-nav="unidade-1">Ver Unidade →</button>
+        </div>
+      </article>
+
+      <!-- Card 2: Sam's Club -->
+      <article class="unit-card aos d1">
+        <div class="unit-card-top">
+          <span class="unit-num">02</span>
+          <span class="unit-city-badge">Campinas</span>
+        </div>
+        <div class="unit-card-body">
+          <h3 class="unit-name">Sam's Club</h3>
+          <p class="unit-ref">Campinas &mdash; SP</p>
+          <div class="unit-phone-row">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.22 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.22a16 16 0 006.86 6.86l.61-.61a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            (19) 99228-8343
+          </div>
+        </div>
+        <div class="unit-card-footer">
+          <a href="https://wa.me/5519992288343?text=Olá! Gostaria de informações sobre a Fussis Sam's Club." class="btn-wpp-sm" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.565 4.147 1.55 5.887L.057 23.394a.75.75 0 00.92.92l5.506-1.493A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.784 9.784 0 01-5.004-1.374l-.36-.213-3.724 1.01 1.01-3.724-.213-.36A9.784 9.784 0 012.182 12C2.182 6.572 6.572 2.182 12 2.182S21.818 6.572 21.818 12 17.428 21.818 12 21.818z"/></svg>
+            WhatsApp
+          </a>
+          <button class="btn-unit-sm" data-nav="unidade-2">Ver Unidade →</button>
+        </div>
+      </article>
+
+      <!-- Card 3: Plaza (Galleria) -->
+      <article class="unit-card aos d2">
+        <div class="unit-card-top">
+          <span class="unit-num">03</span>
+          <span class="unit-city-badge">Campinas</span>
+        </div>
+        <div class="unit-card-body">
+          <h3 class="unit-name">Plaza (Galleria)</h3>
+          <p class="unit-ref">Campinas &mdash; SP</p>
+          <div class="unit-phone-row">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.22 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.22a16 16 0 006.86 6.86l.61-.61a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            (19) 98963-4444
+          </div>
+        </div>
+        <div class="unit-card-footer">
+          <a href="https://wa.me/5519989634444?text=Olá! Gostaria de informações sobre a Fussis Plaza Galleria." class="btn-wpp-sm" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.565 4.147 1.55 5.887L.057 23.394a.75.75 0 00.92.92l5.506-1.493A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.784 9.784 0 01-5.004-1.374l-.36-.213-3.724 1.01 1.01-3.724-.213-.36A9.784 9.784 0 012.182 12C2.182 6.572 6.572 2.182 12 2.182S21.818 6.572 21.818 12 17.428 21.818 12 21.818z"/></svg>
+            WhatsApp
+          </a>
+          <button class="btn-unit-sm" data-nav="unidade-3">Ver Unidade →</button>
+        </div>
+      </article>
+
+
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     UNIDADE 1 — JARDIM DO TREVO (SPA)
+════════════════════════════════════════ -->
+<div id="page-unidade-1" style="display:none" aria-label="Fussis Jardim do Trevo">
+  <div class="unit-detail-top">
+    <div class="unit-breadcrumb"><span data-nav="unidades">← Nossas Unidades</span></div>
+    <div class="unit-detail-inner">
+      <span class="unit-detail-eye">Unidade 01</span>
+      <h1 class="unit-detail-h1">Jardim do Trevo</h1>
+      <p class="unit-detail-city">Campinas — SP</p>
+    </div>
+  </div>
+  <div class="unit-detail-body">
+    <div class="unit-detail-grid">
+      <div class="unit-info-box">
+        <p class="unit-info-box-h">Informações da Unidade</p>
+        <div class="unit-info-row">
+          <div class="unit-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.22 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.22a16 16 0 006.86 6.86l.61-.61a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <div><p class="unit-info-lbl">Telefone</p><p class="unit-info-val">(19) 98999-7203</p></div>
+        </div>
+        <div class="unit-info-row">
+          <div class="unit-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><p class="unit-info-lbl">Endereço</p><p class="unit-info-val">[ENDEREÇO JARDIM DO TREVO]</p></div>
+        </div>
+        <div class="unit-info-row">
+          <div class="unit-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div><p class="unit-info-lbl">Horário</p><p class="unit-info-val">[HORÁRIO DE FUNCIONAMENTO]</p></div>
+        </div>
+      </div>
+      <div class="unit-wpp-box">
+        <p class="unit-wpp-box-h">Fale com esta unidade</p>
+        <p class="unit-wpp-box-sub">Agende sua lavagem ou tire dúvidas diretamente com a equipe do Jardim do Trevo.</p>
+        <a href="https://wa.me/5519989997203?text=Olá! Gostaria de agendar uma lavagem na Fussis Jardim do Trevo." class="btn-wpp" style="display:inline-flex;" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.565 4.147 1.55 5.887L.057 23.394a.75.75 0 00.92.92l5.506-1.493A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.784 9.784 0 01-5.004-1.374l-.36-.213-3.724 1.01 1.01-3.724-.213-.36A9.784 9.784 0 012.182 12C2.182 6.572 6.572 2.182 12 2.182S21.818 6.572 21.818 12 17.428 21.818 12 21.818z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="unit-services-box">
+      <p class="unit-services-h">Serviços disponíveis</p>
+      <div class="unit-chips">
+        <span class="unit-chip">Lavagem Simples</span>
+        <span class="unit-chip">Lavagem com Jet Cera</span>
+        <span class="unit-chip">Lavagem com Cera</span>
+        <span class="unit-chip">Polimento</span>
+        <span class="unit-chip">Vitrificação</span>
+        <span class="unit-chip">Cristalização dos Vidros</span>
+      </div>
+    </div>
+    <div class="map-hold">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Mapa · Jardim do Trevo, Campinas — SP <!-- ⚠️ Substituir pelo iframe do Google Maps -->
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     UNIDADE 2 — SAM'S CLUB (SPA)
+════════════════════════════════════════ -->
+<div id="page-unidade-2" style="display:none" aria-label="Fussis Sam's Club">
+  <div class="unit-detail-top">
+    <div class="unit-breadcrumb"><span data-nav="unidades">← Nossas Unidades</span></div>
+    <div class="unit-detail-inner">
+      <span class="unit-detail-eye">Unidade 02</span>
+      <h1 class="unit-detail-h1">Sam's Club</h1>
+      <p class="unit-detail-city">Campinas — SP</p>
+    </div>
+  </div>
+  <div class="unit-detail-body">
+    <div class="unit-detail-grid">
+      <div class="unit-info-box">
+        <p class="unit-info-box-h">Informações da Unidade</p>
+        <div class="unit-info-row">
+          <div class="unit-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.22 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.22a16 16 0 006.86 6.86l.61-.61a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <div><p class="unit-info-lbl">Telefone</p><p class="unit-info-val">(19) 99228-8343</p></div>
+        </div>
+        <div class="unit-info-row">
+          <div class="unit-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><p class="unit-info-lbl">Endereço</p><p class="unit-info-val">[ENDEREÇO SAM'S CLUB]</p></div>
+        </div>
+        <div class="unit-info-row">
+          <div class="unit-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div><p class="unit-info-lbl">Horário</p><p class="unit-info-val">[HORÁRIO DE FUNCIONAMENTO]</p></div>
+        </div>
+      </div>
+      <div class="unit-wpp-box">
+        <p class="unit-wpp-box-h">Fale com esta unidade</p>
+        <p class="unit-wpp-box-sub">Agende sua lavagem ou tire dúvidas diretamente com a equipe do Sam's Club.</p>
+        <a href="https://wa.me/5519992288343?text=Olá! Gostaria de agendar uma lavagem na Fussis Sam's Club." class="btn-wpp" style="display:inline-flex;" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.565 4.147 1.55 5.887L.057 23.394a.75.75 0 00.92.92l5.506-1.493A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.784 9.784 0 01-5.004-1.374l-.36-.213-3.724 1.01 1.01-3.724-.213-.36A9.784 9.784 0 012.182 12C2.182 6.572 6.572 2.182 12 2.182S21.818 6.572 21.818 12 17.428 21.818 12 21.818z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="unit-services-box">
+      <p class="unit-services-h">Serviços disponíveis</p>
+      <div class="unit-chips">
+        <span class="unit-chip">Lavagem Simples</span><span class="unit-chip">Lavagem com Jet Cera</span><span class="unit-chip">Lavagem com Cera</span><span class="unit-chip">Polimento</span><span class="unit-chip">Vitrificação</span><span class="unit-chip">Cristalização dos Vidros</span>
+      </div>
+    </div>
+    <div class="map-hold">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Mapa · Sam's Club, Campinas — SP <!-- ⚠️ Substituir pelo iframe do Google Maps -->
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     UNIDADE 3 — PLAZA (GALLERIA) (SPA)
+════════════════════════════════════════ -->
+<div id="page-unidade-3" style="display:none" aria-label="Fussis Plaza Galleria">
+  <div class="unit-detail-top">
+    <div class="unit-breadcrumb"><span data-nav="unidades">← Nossas Unidades</span></div>
+    <div class="unit-detail-inner">
+      <span class="unit-detail-eye">Unidade 03</span>
+      <h1 class="unit-detail-h1">Plaza (Galleria)</h1>
+      <p class="unit-detail-city">Campinas — SP</p>
+    </div>
+  </div>
+  <div class="unit-detail-body">
+    <div class="unit-detail-grid">
+      <div class="unit-info-box">
+        <p class="unit-info-box-h">Informações da Unidade</p>
+        <div class="unit-info-row">
+          <div class="unit-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.22 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.22a16 16 0 006.86 6.86l.61-.61a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <div><p class="unit-info-lbl">Telefone</p><p class="unit-info-val">(19) 98963-4444</p></div>
+        </div>
+        <div class="unit-info-row">
+          <div class="unit-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><p class="unit-info-lbl">Endereço</p><p class="unit-info-val">[ENDEREÇO GALLERIA]</p></div>
+        </div>
+        <div class="unit-info-row">
+          <div class="unit-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B82025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div><p class="unit-info-lbl">Horário</p><p class="unit-info-val">[HORÁRIO DE FUNCIONAMENTO]</p></div>
+        </div>
+      </div>
+      <div class="unit-wpp-box">
+        <p class="unit-wpp-box-h">Fale com esta unidade</p>
+        <p class="unit-wpp-box-sub">Agende sua lavagem ou tire dúvidas diretamente com a equipe da Galleria.</p>
+        <a href="https://wa.me/5519989634444?text=Olá! Gostaria de agendar uma lavagem na Fussis Plaza Galleria." class="btn-wpp" style="display:inline-flex;" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.565 4.147 1.55 5.887L.057 23.394a.75.75 0 00.92.92l5.506-1.493A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.784 9.784 0 01-5.004-1.374l-.36-.213-3.724 1.01 1.01-3.724-.213-.36A9.784 9.784 0 012.182 12C2.182 6.572 6.572 2.182 12 2.182S21.818 6.572 21.818 12 17.428 21.818 12 21.818z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="unit-services-box">
+      <p class="unit-services-h">Serviços disponíveis</p>
+      <div class="unit-chips">
+        <span class="unit-chip">Lavagem Simples</span><span class="unit-chip">Lavagem com Jet Cera</span><span class="unit-chip">Lavagem com Cera</span><span class="unit-chip">Polimento</span><span class="unit-chip">Vitrificação</span><span class="unit-chip">Cristalização dos Vidros</span>
+      </div>
+    </div>
+    <div class="map-hold">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Mapa · Galleria Shopping, Campinas — SP <!-- ⚠️ Substituir pelo iframe do Google Maps -->
+    </div>
+  </div>
+</div>
+
+
+<!-- WHATSAPP FLOAT -->
+<a class="wpp-float" href="https://wa.me/[WHATSAPP]?text=Olá! Gostaria de informações sobre a Fussis." aria-label="WhatsApp"> <!-- ⚠️ Substituir [WHATSAPP] -->
+  <div class="wpp-pulse"></div>
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.565 4.147 1.55 5.887L.057 23.394a.75.75 0 00.92.92l5.506-1.493A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.784 9.784 0 01-5.004-1.374l-.36-.213-3.724 1.01 1.01-3.724-.213-.36A9.784 9.784 0 012.182 12C2.182 6.572 6.572 2.182 12 2.182S21.818 6.572 21.818 12 17.428 21.818 12 21.818z"/></svg>
+</a>
+
+<!-- MOBILE OVERLAY -->
+<div class="mob-overlay" id="mobOverlay"></div>
+<nav class="mob-menu" id="mobMenu" aria-label="Menu mobile">
+  <span class="mob-link active" data-nav="inicio">Início</span>
+  <span class="mob-link" data-nav="servicos">Serviços</span>
+  <span class="mob-link" data-nav="produtos">Produtos</span>
+  <p class="mob-section-lbl">Unidades</p>
+  <a href="https://www.google.com/maps/place/Fussi's+Lava+R%C3%A1pido+Jardim+do+Trevo/@-22.93261,-47.070456,15z/data=!4m6!3m5!1s0x94c8c8d9eae7b04f:0xb2cab7aeb186e98d!8m2!3d-22.9326104!4d-47.0704563!16s%2Fg%2F1s04hss2b?hl=pt-PT&entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="mob-sub-link" onclick="closeMob()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    Jardim do Trevo
+  </a>
+  <a href="https://www.google.com/maps/place/Fussi's+Lava+R%C3%A1pido+Sam's+Club+Campinas/@-22.861012,-47.023192,13z/data=!4m6!3m5!1s0x94c8c5c36d4276bd:0x17d289f31241c9d0!8m2!3d-22.8610123!4d-47.023192!16s%2Fg%2F11mhg0g9w7?hl=pt-BR&entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="mob-sub-link" onclick="closeMob()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    Sam's Club
+  </a>
+  <a href="https://www.google.com/maps/place/Fussi's+Lava+R%C3%A1pido+Plaza+Galeria+Office+Campinas/@-22.865877,-47.022924,16z/data=!4m6!3m5!1s0x94c8c5588f416d6b:0xd10f746bc268e9e7!8m2!3d-22.8658769!4d-47.0229239!16s%2Fg%2F11ns9zvhtr?hl=pt-BR&entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="mob-sub-link" onclick="closeMob()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    Plaza (Galleria)
+  </a>
+  <span class="mob-link" data-nav="agendamento">Agendamento</span>
+  <span class="mob-link" data-nav="contato">Contato</span>
+  <div class="mob-divider"></div>
+  <button class="btn-primary" id="openModalMob" style="width:100%;justify-content:center;">Agendar Lavagem</button>
+</nav>
+
+<!-- MODAL FUNIL -->
+<div class="modal-bg" id="modalBg" role="dialog" aria-modal="true" aria-label="Agendamento">
+  <div class="modal-box">
+    <div class="modal-head">
+      <span class="modal-logo">FUSSIS</span>
+      <button class="modal-close-btn" id="closeModal" aria-label="Fechar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="modal-progress">
+      <div class="modal-prog-bar active" id="pb1"><div class="modal-prog-fill"></div></div>
+      <div class="modal-prog-bar" id="pb2"><div class="modal-prog-fill"></div></div>
+      <div class="modal-prog-bar" id="pb3"><div class="modal-prog-fill"></div></div>
+      <div class="modal-prog-bar" id="pb4"><div class="modal-prog-fill"></div></div>
+    </div>
+    <div class="modal-body">
+
+      <!-- STEP 1: Dados -->
+      <div class="modal-step active" id="step1">
+        <p class="modal-step-eye">Passo 1 de 4</p>
+        <h3 class="modal-step-title">Seus dados</h3>
+        <p class="modal-step-sub">Para confirmarmos o seu agendamento.</p>
+        <div class="modal-field">
+          <label class="modal-label" for="fNome">Nome completo</label>
+          <input class="modal-input" type="text" id="fNome" placeholder="Seu nome" autocomplete="name">
+        </div>
+        <div class="modal-field">
+          <label class="modal-label" for="fWpp">WhatsApp</label>
+          <input class="modal-input" type="tel" id="fWpp" placeholder="(00) 00000-0000" autocomplete="tel">
+        </div>
+        <button class="btn-primary modal-next" id="next1">Próximo →</button>
+      </div>
+
+      <!-- STEP 2: Serviço -->
+      <div class="modal-step" id="step2">
+        <p class="modal-step-eye">Passo 2 de 4</p>
+        <h3 class="modal-step-title">Qual serviço?</h3>
+        <p class="modal-step-sub">Selecione o serviço desejado.</p>
+        <div class="modal-opts">
+          <button class="modal-opt" data-group="servico" data-value="Lavagem Simples">Lavagem Simples</button>
+          <button class="modal-opt" data-group="servico" data-value="Lavagem com Jet Cera">Lavagem com Jet Cera</button>
+          <button class="modal-opt" data-group="servico" data-value="Lavagem com Cera">Lavagem com Cera</button>
+          <button class="modal-opt" data-group="servico" data-value="Polimento">Polimento</button>
+          <button class="modal-opt" data-group="servico" data-value="Vitrificação">Vitrificação</button>
+          <button class="modal-opt" data-group="servico" data-value="Cristalização dos Vidros">Cristalização dos Vidros</button>
+        </div>
+        <button class="btn-primary modal-next" id="next2">Próximo →</button>
+      </div>
+
+      <!-- STEP 3: Veículo -->
+      <div class="modal-step" id="step3">
+        <p class="modal-step-eye">Passo 3 de 4</p>
+        <h3 class="modal-step-title">Tipo de veículo</h3>
+        <p class="modal-step-sub">Nos ajuda a preparar o serviço certo.</p>
+        <div class="modal-opts">
+          <button class="modal-opt" data-group="veiculo" data-value="Carro">Carro</button>
+          <button class="modal-opt" data-group="veiculo" data-value="SUV">SUV / Crossover</button>
+          <button class="modal-opt" data-group="veiculo" data-value="Caminhonete">Caminhonete</button>
+          <button class="modal-opt" data-group="veiculo" data-value="Moto">Moto</button>
+        </div>
+        <button class="btn-primary modal-next" id="next3">Finalizar →</button>
+      </div>
+
+      <!-- STEP 4: Sucesso -->
+      <div class="modal-step" id="step4">
+        <div class="modal-success-wrap">
+          <div class="modal-success-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3 class="modal-success-title" id="successTitle">Tudo certo!</h3>
+          <p class="modal-success-text" id="successText">Clique abaixo para finalizar seu agendamento pelo WhatsApp. Nossa equipe confirmará em breve.</p>
+          <a id="wppSuccessBtn" href="#" class="btn-wpp modal-wpp-btn" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.565 4.147 1.55 5.887L.057 23.394a.75.75 0 00.92.92l5.506-1.493A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.784 9.784 0 01-5.004-1.374l-.36-.213-3.724 1.01 1.01-3.724-.213-.36A9.784 9.784 0 012.182 12C2.182 6.572 6.572 2.182 12 2.182S21.818 6.572 21.818 12 17.428 21.818 12 21.818z"/></svg>
+            Confirmar pelo WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  'use strict';
+
+  /* ── Constants ── */
+  const WPP_NUMBER = '[WHATSAPP]'; // ⚠️ Substituir pelo número: ex. 5511999999999
+
+  /* ── Data ── */
+  const fd = { nome:'', wpp:'', servico:'', veiculo:'' };
+  let preselectedService = '';
+
+  /* ── Header scroll ── */
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  /* ── Navigation ── */
+  const SPA_PAGES = ['produtos','agendamento','unidades','unidade-1','unidade-2','unidade-3'];
+
+  function navigate(target) {
+    closeMob();
+    const isSpa = SPA_PAGES.includes(target);
+    document.getElementById('main-site').style.display = isSpa ? 'none' : '';
+    SPA_PAGES.forEach(p => {
+      const pg = document.getElementById('page-' + p);
+      if (pg) pg.style.display = (isSpa && p === target) ? '' : 'none';
+    });
+    if (isSpa) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      if (target === 'inicio') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        const el = document.getElementById(target);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+    document.querySelectorAll('[data-nav]').forEach(l => {
+      l.classList.toggle('active', l.dataset.nav === target);
+    });
+  }
+
+  document.querySelectorAll('[data-nav]').forEach(el => {
+    el.addEventListener('click', () => navigate(el.dataset.nav));
+  });
+
+  /* Scroll CTA in hero */
+  document.querySelectorAll('[data-scroll]').forEach(el => {
+    el.addEventListener('click', () => {
+      const sec = document.getElementById(el.dataset.scroll);
+      if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  /* Service card CTAs with pre-selection */
+  document.querySelectorAll('[data-modal-service]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      preselectedService = btn.dataset.modalService;
+      openModal();
+    });
+  });
+
+  /* Footer links */
+  document.querySelectorAll('.footer-link[data-nav]').forEach(el => {
+    el.addEventListener('click', () => navigate(el.dataset.nav));
+  });
+
+  /* Seleção de unidade no agendamento */
+  function selectSchedUnit(unit) {
+    const link = document.getElementById('sched-wpp-link');
+    if (link && unit) {
+      link.href = `https://wa.me/[WHATSAPP]?text=${encodeURIComponent('Olá! Gostaria de agendar uma lavagem na Fussis — unidade ' + unit + '.')}`;
+    }
+  }
+
+  /* ── Mobile menu ── */
+  const hamburger = document.getElementById('hamburger');
+  const mobOverlay = document.getElementById('mobOverlay');
+  const mobMenu    = document.getElementById('mobMenu');
+
+  function openMob()  { hamburger.classList.add('open'); mobOverlay.classList.add('open'); mobMenu.classList.add('open'); document.body.style.overflow = 'hidden'; }
+  function closeMob() { hamburger.classList.remove('open'); mobOverlay.classList.remove('open'); mobMenu.classList.remove('open'); document.body.style.overflow = ''; }
+
+  hamburger.addEventListener('click', () => hamburger.classList.contains('open') ? closeMob() : openMob());
+
+  /* ── Dropdown Unidades ── */
+  const ddBtn   = document.getElementById('nav-unidades-btn');
+  const ddPanel = document.getElementById('nav-unidades-panel');
+  if (ddBtn && ddPanel) {
+    ddBtn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      const open = ddPanel.classList.toggle('open');
+      ddBtn.classList.toggle('open', open);
+      ddBtn.setAttribute('aria-expanded', open);
+    });
+    document.addEventListener('click', function() {
+      ddPanel.classList.remove('open');
+      ddBtn.classList.remove('open');
+      ddBtn.setAttribute('aria-expanded', 'false');
+    });
+    ddPanel.addEventListener('click', function(e) { e.stopPropagation(); });
+  }
+  mobOverlay.addEventListener('click', closeMob);
+  document.getElementById('openModalMob').addEventListener('click', () => { closeMob(); openModal(); });
+
+  /* ── Modal ── */
+  const modalBg = document.getElementById('modalBg');
+  let currentStep = 1;
+
+  function openModal() {
+    preselectedService && preselectService(preselectedService);
+    modalBg.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    goStep(1);
+  }
+  function closeModal() {
+    modalBg.classList.remove('open');
+    document.body.style.overflow = '';
+    preselectedService = '';
+  }
+  function preselectService(svc) {
+    document.querySelectorAll('.modal-opt[data-group="servico"]').forEach(o => {
+      o.classList.toggle('selected', o.dataset.value === svc);
+    });
+    fd.servico = svc;
+  }
+  function goStep(n) {
+    currentStep = n;
+    document.querySelectorAll('.modal-step').forEach(s => s.classList.remove('active'));
+    document.getElementById('step' + n).classList.add('active');
+    ['pb1','pb2','pb3','pb4'].forEach((id, i) => {
+      const bar = document.getElementById(id);
+      bar.classList.remove('active','done');
+      if (i + 1 < n) bar.classList.add('done');
+      if (i + 1 === n) bar.classList.add('active');
+    });
+    // fill progress bars
+    document.querySelectorAll('.modal-prog-bar.done .modal-prog-fill, .modal-prog-bar.active .modal-prog-fill').forEach(f => {
+      f.style.width = '100%';
+    });
+    document.querySelectorAll('.modal-prog-bar:not(.done):not(.active) .modal-prog-fill').forEach(f => {
+      f.style.width = '0';
+    });
+  }
+
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  modalBg.addEventListener('click', e => { if (e.target === modalBg) closeModal(); });
+  document.querySelectorAll('#openModal, #openModal2, #openModal3').forEach(b => b.addEventListener('click', openModal));
+
+  document.getElementById('next1').addEventListener('click', () => {
+    fd.nome = document.getElementById('fNome').value.trim();
+    fd.wpp  = document.getElementById('fWpp').value.trim();
+    if (!fd.nome || !fd.wpp) { alert('Preencha seu nome e WhatsApp para continuar.'); return; }
+    goStep(2);
+  });
+  document.getElementById('next2').addEventListener('click', () => {
+    if (!fd.servico) { alert('Selecione um serviço para continuar.'); return; }
+    goStep(3);
+  });
+  document.getElementById('next3').addEventListener('click', () => {
+    if (!fd.veiculo) { alert('Selecione o tipo de veículo para continuar.'); return; }
+    buildSuccess();
+    goStep(4);
+  });
+
+  /* Option buttons */
+  document.querySelectorAll('.modal-opt').forEach(opt => {
+    opt.addEventListener('click', () => {
+      const group = opt.dataset.group;
+      document.querySelectorAll(`.modal-opt[data-group="${group}"]`).forEach(o => o.classList.remove('selected'));
+      opt.classList.add('selected');
+      fd[group] = opt.dataset.value;
+    });
+  });
+
+  function buildSuccess() {
+    document.getElementById('successTitle').textContent = 'Tudo certo, ' + fd.nome.split(' ')[0] + '!';
+    document.getElementById('successText').textContent = fd.servico + ' para seu ' + fd.veiculo + '. Clique abaixo para finalizar pelo WhatsApp.';
+    const msg = `Olá, Fussis! Me chamo ${fd.nome} e gostaria de agendar *${fd.servico}* para meu *${fd.veiculo}*. Meu WhatsApp é ${fd.wpp}.`;
+    document.getElementById('wppSuccessBtn').href = `https://wa.me/${WPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+  }
+
+  /* ── Intersection Observer (scroll animations) ── */
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.14 });
+  document.querySelectorAll('.aos').forEach(el => io.observe(el));
+
+  /* ── Counter animation ── */
+  function animateCounter(el, target, duration) {
+    const suffix = el.dataset.suffix || '';
+    const start = performance.now();
+    (function tick(now) {
+      const p = Math.min((now - start) / duration, 1);
+      const ease = 1 - Math.pow(1 - p, 3);
+      const val = Math.round(ease * target);
+      el.textContent = val.toLocaleString('pt-BR') + suffix;
+      if (p < 1) requestAnimationFrame(tick);
+    })(start);
+  }
+
+  const statsObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.currentTarget.querySelectorAll('.stat-number[data-target]').forEach(el => {
+          if (!el.dataset.static) animateCounter(el, +el.dataset.target, 1800);
+        });
+        statsObs.unobserve(e.currentTarget);
+      }
+    });
+  }, { threshold: 0.4 });
+  const statsSection = document.querySelector('.stats');
+  if (statsSection) statsObs.observe(statsSection);
+
+})();
+</script>
+</body>
+</html>
